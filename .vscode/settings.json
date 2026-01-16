@@ -1,0 +1,9 @@
+{
+    "notebook.cellToolbarVisibility": "hover",
+    "notebook.cellFocusIndicator": "gutter",
+    "notebook.compactView": false,
+    "notebook.consolidatedRunButton": true,
+    "notebook.cellExecutionTimeVerbosity": "verbose",
+    "notebook.editorOptionsCustomizations": {},
+    "notebook.showFoldingControls": "mouseover"
+}
