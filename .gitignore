@@ -1,5 +1,5 @@
 __pycache__/
 .venv/
-.env
 .vscode/
-Attachments/
+attachments/
+raw_data/
