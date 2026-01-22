@@ -2,4 +2,6 @@ __pycache__/
 .venv/
 .vscode/
 raw_data/
-Data_acquisition/
+data_acquisition/csv_format_tests/
+data_acquisition/msa1_copy/
+data_acquisition/msa1_data/
