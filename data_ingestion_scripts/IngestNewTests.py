@@ -86,7 +86,7 @@ for json_file in new_files:
 
     # --- Merge passed column SAFELY
     if test_id not in df_results["test_id"].values:
-        print(f"⚠️  Skipping test_id {test_id}: no test_results entry found.")
+        print(f"Skipping test_id {test_id}: no test_results entry found.")
         continue  # skip ingestion
 
     passed_map = df_results.set_index("test_id").loc[test_id]
@@ -124,6 +124,6 @@ df_sample.to_csv(CSV_DIR / "samples_clean.csv", index=False)
 df_channel_data.to_csv(CSV_DIR / "channel_data_clean.csv", index=False)
 df_channel_stats.to_csv(CSV_DIR / "channel_stats_clean.csv", index=False)
 
-print("✅ New tests successfully integrated.")
+print("New tests successfully integrated.")
 
 # %%

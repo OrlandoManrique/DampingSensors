@@ -1,0 +1,119 @@
+file,SensID,column,nan_count
+03_imu_data_20251204_135847.csv,707,AccY,1
+03_imu_data_20251204_135847.csv,707,AccZ,1
+04_imu_data_20251204_135922.csv,ERROR: Invalid command!,AccX,1
+04_imu_data_20251204_135922.csv,ERROR: Invalid command!,AccY,1
+04_imu_data_20251204_135922.csv,ERROR: Invalid command!,AccZ,1
+09_imu_data_20251204_140506.csv,249,AccY,1
+09_imu_data_20251204_140506.csv,249,AccZ,1
+10_imu_data_20251204_140533.csv,23,AccZ,1
+10_imu_data_20251204_140533.csv,35,AccY,1
+10_imu_data_20251204_140533.csv,35,AccZ,1
+11_imu_data_20251204_140641.csv,49,AccX,1
+11_imu_data_20251204_140641.csv,49,AccY,1
+11_imu_data_20251204_140641.csv,49,AccZ,1
+14_imu_data_20251204_140925.csv,ERROR: Invalid command!,AccX,1
+14_imu_data_20251204_140925.csv,ERROR: Invalid command!,AccY,1
+14_imu_data_20251204_140925.csv,ERROR: Invalid command!,AccZ,1
+18_imu_data_20251204_141503.csv,ERROR: Invalid command!,AccX,1
+18_imu_data_20251204_141503.csv,ERROR: Invalid command!,AccY,1
+18_imu_data_20251204_141503.csv,ERROR: Invalid command!,AccZ,1
+19_imu_data_20251204_141529.csv,ERROR: Invalid command!,AccX,1
+19_imu_data_20251204_141529.csv,ERROR: Invalid command!,AccY,1
+19_imu_data_20251204_141529.csv,ERROR: Invalid command!,AccZ,1
+20_imu_data_20251204_141554.csv,8578,AccX,1
+20_imu_data_20251204_141554.csv,8578,AccY,1
+20_imu_data_20251204_141554.csv,8578,AccZ,1
+21_imu_data_20251204_141656.csv,28,AccZ,1
+22_imu_data_20251204_141746.csv,ERROR: Invalid command!,AccX,1
+22_imu_data_20251204_141746.csv,ERROR: Invalid command!,AccY,1
+22_imu_data_20251204_141746.csv,ERROR: Invalid command!,AccZ,1
+23_imu_data_20251204_141900.csv,ERROR: Invalid command!,AccX,1
+23_imu_data_20251204_141900.csv,ERROR: Invalid command!,AccY,1
+23_imu_data_20251204_141900.csv,ERROR: Invalid command!,AccZ,1
+28_imu_data_20251204_142337.csv,ERROR: Invalid command!,AccX,1
+28_imu_data_20251204_142337.csv,ERROR: Invalid command!,AccY,1
+28_imu_data_20251204_142337.csv,ERROR: Invalid command!,AccZ,1
+30_imu_data_20251204_142647.csv,40,AccX,1
+30_imu_data_20251204_142647.csv,40,AccY,1
+30_imu_data_20251204_142647.csv,40,AccZ,1
+31_imu_data_20251204_142755.csv,ERROR: Invalid command!,AccX,1
+31_imu_data_20251204_142755.csv,ERROR: Invalid command!,AccY,1
+31_imu_data_20251204_142755.csv,ERROR: Invalid command!,AccZ,1
+35_imu_data_20251204_143104.csv,ERROR: Invalid command!,AccX,1
+35_imu_data_20251204_143104.csv,ERROR: Invalid command!,AccY,1
+35_imu_data_20251204_143104.csv,ERROR: Invalid command!,AccZ,1
+39_imu_data_20251204_143309.csv,0,AccZ,1
+41_imu_data_20251204_143803.csv,197007,AccY,1
+41_imu_data_20251204_143803.csv,197007,AccZ,1
+42_imu_data_20251204_143829.csv,38,AccZ,1
+42_imu_data_20251204_143829.csv,ERROR: Invalid command!,AccX,1
+42_imu_data_20251204_143829.csv,ERROR: Invalid command!,AccY,1
+42_imu_data_20251204_143829.csv,ERROR: Invalid command!,AccZ,1
+43_imu_data_20251204_143857.csv,0,AccY,2
+43_imu_data_20251204_143857.csv,0,AccZ,2
+45_imu_data_20251204_143952.csv,ERROR: Invalid command!,AccX,1
+45_imu_data_20251204_143952.csv,ERROR: Invalid command!,AccY,1
+45_imu_data_20251204_143952.csv,ERROR: Invalid command!,AccZ,1
+46_imu_data_20251204_144038.csv,130,AccX,1
+46_imu_data_20251204_144038.csv,130,AccY,1
+46_imu_data_20251204_144038.csv,130,AccZ,1
+47_imu_data_20251204_144100.csv,ERROR: Invalid command!,AccX,1
+47_imu_data_20251204_144100.csv,ERROR: Invalid command!,AccY,1
+47_imu_data_20251204_144100.csv,ERROR: Invalid command!,AccZ,1
+48_imu_data_20251204_144125.csv,ERROR: Invalid command!,AccX,1
+48_imu_data_20251204_144125.csv,ERROR: Invalid command!,AccY,1
+48_imu_data_20251204_144125.csv,ERROR: Invalid command!,AccZ,1
+50_imu_data_20251204_144231.csv,77,AccY,1
+50_imu_data_20251204_144231.csv,77,AccZ,1
+50_imu_data_20251204_144231.csv,ERROR: Invalid command!,AccX,1
+50_imu_data_20251204_144231.csv,ERROR: Invalid command!,AccY,1
+50_imu_data_20251204_144231.csv,ERROR: Invalid command!,AccZ,1
+51_imu_data_20251204_144308.csv,627,AccY,1
+51_imu_data_20251204_144308.csv,627,AccZ,1
+52_imu_data_20251204_144356.csv,ERROR: Invalid command!,AccX,1
+52_imu_data_20251204_144356.csv,ERROR: Invalid command!,AccY,1
+52_imu_data_20251204_144356.csv,ERROR: Invalid command!,AccZ,1
+53_imu_data_20251204_144516.csv,ERROR: Invalid command!,AccX,1
+53_imu_data_20251204_144516.csv,ERROR: Invalid command!,AccY,1
+53_imu_data_20251204_144516.csv,ERROR: Invalid command!,AccZ,1
+54_imu_data_20251204_144602.csv,325,AccY,1
+54_imu_data_20251204_144602.csv,325,AccZ,1
+57_imu_data_20251204_144746.csv,386,AccX,1
+57_imu_data_20251204_144746.csv,386,AccY,1
+57_imu_data_20251204_144746.csv,386,AccZ,1
+59_imu_data_20251204_144915.csv,49,AccY,1
+59_imu_data_20251204_144915.csv,49,AccZ,1
+59_imu_data_20251204_144915.csv,131099,AccZ,1
+60_imu_data_20251204_145005.csv,ERROR: Invalid command!,AccX,1
+60_imu_data_20251204_145005.csv,ERROR: Invalid command!,AccY,1
+60_imu_data_20251204_145005.csv,ERROR: Invalid command!,AccZ,1
+61_imu_data_20251204_145110.csv,ERROR: Invalid command!,AccX,1
+61_imu_data_20251204_145110.csv,ERROR: Invalid command!,AccY,1
+61_imu_data_20251204_145110.csv,ERROR: Invalid command!,AccZ,1
+64_imu_data_20251204_145423.csv,ERROR: Invalid command!,AccX,1
+64_imu_data_20251204_145423.csv,ERROR: Invalid command!,AccY,1
+64_imu_data_20251204_145423.csv,ERROR: Invalid command!,AccZ,1
+66_imu_data_20251204_145637.csv,781,AccY,1
+66_imu_data_20251204_145637.csv,781,AccZ,1
+66_imu_data_20251204_145637.csv,ERROR: Invalid command!,AccX,1
+66_imu_data_20251204_145637.csv,ERROR: Invalid command!,AccY,1
+66_imu_data_20251204_145637.csv,ERROR: Invalid command!,AccZ,1
+67_imu_data_20251204_145735.csv,ERROR: Invalid command!,AccX,1
+67_imu_data_20251204_145735.csv,ERROR: Invalid command!,AccY,1
+67_imu_data_20251204_145735.csv,ERROR: Invalid command!,AccZ,1
+68_imu_data_20251204_145832.csv,ERROR: Invalid command!,AccX,1
+68_imu_data_20251204_145832.csv,ERROR: Invalid command!,AccY,1
+68_imu_data_20251204_145832.csv,ERROR: Invalid command!,AccZ,1
+71_imu_data_20251204_150019.csv,328,AccY,1
+71_imu_data_20251204_150019.csv,328,AccZ,1
+71_imu_data_20251204_150019.csv,433,AccY,1
+71_imu_data_20251204_150019.csv,433,AccZ,1
+72_imu_data_20251204_150044.csv,-38,AccZ,1
+72_imu_data_20251204_150044.csv,0,AccZ,1
+76_imu_data_20251204_150242.csv,376,AccX,1
+76_imu_data_20251204_150242.csv,376,AccY,1
+76_imu_data_20251204_150242.csv,376,AccZ,1
+76_imu_data_20251204_150242.csv,ERROR: Invalid command!,AccX,1
+76_imu_data_20251204_150242.csv,ERROR: Invalid command!,AccY,1
+76_imu_data_20251204_150242.csv,ERROR: Invalid command!,AccZ,1

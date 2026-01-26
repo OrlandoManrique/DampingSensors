@@ -4,4 +4,4 @@ __pycache__/
 raw_data/
 data_acquisition/csv_format_tests/
 data_acquisition/msa1_copy/
-data_acquisition/msa1_data/
+ml_model/logistic_regression1.ipynb

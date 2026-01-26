@@ -11,14 +11,14 @@ import matplotlib.pyplot as plt
 
 BASE_DIR = Path(__file__).resolve().parent
 
-print("📂 Loading flattened datasets...\n")
+print("Loading flattened datasets...\n")
 
 df_test = pd.read_csv(BASE_DIR / "test.csv")
 df_sample = pd.read_csv(BASE_DIR / "samples.csv")
 df_channel_data = pd.read_csv(BASE_DIR / "channel_data.csv")
 df_channel_stats = pd.read_csv(BASE_DIR / "channel_stats.csv")
 
-print("✅ CSVs loaded successfully.\n")
+print("CSVs loaded successfully.\n")
 
 # %%
 # --- 2. Quick structure summary ---
@@ -39,9 +39,9 @@ print(f"Unique test IDs (sorted numerically): {sorted_ids}\n")
 
 # Check duplicates
 if df_test['test_id'].duplicated().any():
-    print("⚠️  Warning: duplicate test_id values found in df_test.\n")
+    print(" Warning: duplicate test_id values found in df_test.\n")
 else:
-    print("✅ All test_id values are unique.\n")
+    print("All test_id values are unique.\n")
 
 # %%
 # --- 4. Validate sample counts per test ---
@@ -61,15 +61,15 @@ df_merge["count_match"] = df_merge["sample_count"] == df_merge["actual_sample_co
 mismatch = df_merge.loc[~df_merge["count_match"]]
 
 if len(mismatch) == 0:
-    print("✅ All tests have matching sample counts.\n")
+    print("All tests have matching sample counts.\n")
 else:
-    print("⚠️ Mismatch found in sample counts:")
+    print("Mismatch found in sample counts:")
     print(mismatch[["test_id", "sample_count", "actual_sample_count"]])
 
 # %%
 # --- 5. Validate aggregate stats match raw data ---
 
-print("🔍 Validating one sample of channel stats against raw data...")
+print("Validating one sample of channel stats against raw data...")
 
 # Pick one example test/channel combination
 example_row = df_channel_stats.iloc[0]
@@ -90,9 +90,9 @@ print(f"Test {t_id} - {pos}-{side}")
 print(f"Stored mean:     {stored_mean:.6f}")
 print(f"Recomputed mean: {recomputed_mean:.6f}")
 if abs(stored_mean - recomputed_mean) < 1e-6:
-    print("✅ Stats match perfectly.\n")
+    print("Stats match perfectly.\n")
 else:
-    print("⚠️  Difference detected in mean values!\n")
+    print("Difference detected in mean values!\n")
 
 # %%
 # --- 6. Visualization: average mean values across channels ---
@@ -111,6 +111,6 @@ plt.tight_layout()
 plt.show()
 
 # %%
-print("✅ Verification completed successfully.")
+print("Verification completed successfully.")
 
 # %%
