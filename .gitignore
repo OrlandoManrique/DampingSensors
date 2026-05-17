@@ -5,3 +5,4 @@ raw_data/
 data_acquisition/csv_format_tests/
 data_acquisition/msa1_copy/
 ml_model/logistic_regression1.ipynb
+git rm --cached csv_data/pipeline_v3/0_signals.csv
