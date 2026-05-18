@@ -1,0 +1,29 @@
+# Core data processing
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+openpyxl==3.1.5
+
+# Machine learning
+scikit-learn==1.8.0
+joblib==1.5.3
+
+# Signal analysis and feature engineering
+dtaidistance==2.3.13
+tqdm==4.67.1
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.5.2
+
+# Notebook workflow
+jupyter==1.1.1
+notebook==7.5.1
+ipykernel==7.1.0
+ipython==9.9.0
+ipywidgets==8.1.8
+
+# Data acquisition and external data access
+pyserial==3.5
+psycopg2-binary==2.9.11
