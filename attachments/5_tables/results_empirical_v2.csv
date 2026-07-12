@@ -1,0 +1,11 @@
+,feature,min,max
+0,cost_good,0.274,0.658
+1,path_length_good,107.0,131.0
+2,cost_bad,0.324,0.799
+3,path_length_bad,117.0,140.0
+4,p1_exists,1.0,1.0
+5,p1_ratio,28.642,53.984
+6,MSE_good,0.018,3.631
+7,MAE_good,0.111,1.055
+8,MSE_bad,0.038,5.059
+9,MAE_bad,0.159,1.261
