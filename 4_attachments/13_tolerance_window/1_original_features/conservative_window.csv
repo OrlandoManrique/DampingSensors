@@ -1,0 +1,3 @@
+subset,inside,TP,FP,FN,TN,accuracy,precision,recall
+train,0,0,0,925,1047,0.5309330628803245,,0.0
+test,0,0,0,227,265,0.5386178861788617,,0.0

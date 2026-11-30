@@ -1,0 +1,70 @@
+{
+  "model": "xgboost",
+  "space": "raw",
+  "title": "XGBoost | raw features",
+  "features": [
+    "p1_exists",
+    "p1_ratio",
+    "cost_good",
+    "path_good",
+    "cost_bad",
+    "path_bad",
+    "MSE_good",
+    "MAE_good",
+    "MSE_bad",
+    "MAE_bad"
+  ],
+  "threshold": 0.5,
+  "seed": 42,
+  "best_params": {
+    "colsample_bytree": 1.0,
+    "learning_rate": 0.03,
+    "max_depth": 5,
+    "min_child_weight": 5,
+    "n_estimators": 100,
+    "subsample": 1.0
+  },
+  "train_data": "0_data/6_PCA_dataset/1_features/2_features_train.csv",
+  "test_data": "0_data/6_PCA_dataset/1_features/3_features_test.csv",
+  "train_signals": 1972,
+  "test_signals": 492,
+  "cv": {
+    "accuracy": {
+      "mean": 0.8340472880093233,
+      "std": 0.07905261420618497
+    },
+    "precision": {
+      "mean": 0.8353257671293474,
+      "std": 0.1231585028934086
+    },
+    "recall": {
+      "mean": 0.8379311392808898,
+      "std": 0.05986963138793154
+    },
+    "f1": {
+      "mean": 0.8300805882142714,
+      "std": 0.06823680468571383
+    },
+    "roc_auc": {
+      "mean": 0.9300429927898858,
+      "std": 0.04482441110300424
+    },
+    "average_precision": {
+      "mean": 0.9235235355296514,
+      "std": 0.043321883912797864
+    }
+  },
+  "test": {
+    "accuracy": 0.8861788617886179,
+    "precision": 0.9130434782608695,
+    "recall": 0.8325991189427313,
+    "specificity": 0.9320754716981132,
+    "f1": 0.8709677419354839,
+    "roc_auc": 0.9513756129997506,
+    "average_precision": 0.9367610641139075,
+    "true_negative": 247.0,
+    "false_positive": 18.0,
+    "false_negative": 38.0,
+    "true_positive": 189.0
+  }
+}

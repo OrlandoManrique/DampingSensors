@@ -1,0 +1,1973 @@
+test_id,vehicle,position,side,label,fold
+15,koz j111,front,left,0,3
+15,koz j111,front,right,0,3
+15,koz j111,rear,left,0,3
+15,koz j111,rear,right,0,3
+16,koz j111,front,left,0,3
+16,koz j111,front,right,0,3
+16,koz j111,rear,left,0,3
+16,koz j111,rear,right,0,3
+19,koz j111,front,left,0,3
+19,koz j111,front,right,0,3
+19,koz j111,rear,left,0,3
+19,koz j111,rear,right,0,3
+23,mn jr110,front,left,1,4
+23,mn jr110,front,right,1,4
+23,mn jr110,rear,left,1,4
+23,mn jr110,rear,right,1,4
+27,mn jr110,front,left,1,4
+27,mn jr110,front,right,1,4
+27,mn jr110,rear,left,1,4
+27,mn jr110,rear,right,1,4
+31,la zy251,front,left,1,3
+31,la zy251,front,right,1,3
+31,la zy251,rear,left,1,3
+31,la zy251,rear,right,1,3
+32,la zy251,front,left,1,3
+32,la zy251,front,right,1,3
+32,la zy251,rear,left,1,3
+32,la zy251,rear,right,1,3
+33,la zy251,front,left,1,3
+33,la zy251,front,right,1,3
+33,la zy251,rear,left,1,3
+33,la zy251,rear,right,1,3
+34,la zy251,front,left,1,3
+34,la zy251,front,right,1,3
+34,la zy251,rear,left,1,3
+34,la zy251,rear,right,1,3
+35,la zy251,front,left,0,3
+35,la zy251,front,right,0,3
+35,la zy251,rear,left,1,3
+35,la zy251,rear,right,1,3
+36,la zy251,front,left,1,3
+36,la zy251,front,right,1,3
+36,la zy251,rear,left,1,3
+36,la zy251,rear,right,1,3
+37,mn jr110,front,left,1,4
+37,mn jr110,front,right,1,4
+37,mn jr110,rear,left,1,4
+37,mn jr110,rear,right,1,4
+38,mued84h,front,left,1,1
+38,mued84h,front,right,1,1
+38,mued84h,rear,left,1,1
+38,mued84h,rear,right,1,1
+39,mued84h,front,left,1,1
+39,mued84h,front,right,1,1
+39,mued84h,rear,left,1,1
+39,mued84h,rear,right,1,1
+40,mued84h,front,left,1,1
+40,mued84h,front,right,1,1
+40,mued84h,rear,left,1,1
+40,mued84h,rear,right,1,1
+41,mued84h,front,left,1,1
+41,mued84h,front,right,1,1
+41,mued84h,rear,left,1,1
+41,mued84h,rear,right,1,1
+42,mued84h,front,left,1,1
+42,mued84h,front,right,1,1
+42,mued84h,rear,left,1,1
+42,mued84h,rear,right,1,1
+43,dahgp201,front,left,1,3
+43,dahgp201,front,right,1,3
+43,dahgp201,rear,left,1,3
+43,dahgp201,rear,right,1,3
+44,dahgp201,front,left,1,3
+44,dahgp201,front,right,1,3
+44,dahgp201,rear,left,1,3
+44,dahgp201,rear,right,1,3
+45,dahgp201,front,left,1,3
+45,dahgp201,front,right,1,3
+45,dahgp201,rear,left,1,3
+45,dahgp201,rear,right,1,3
+46,cha mh838,front,left,1,1
+46,cha mh838,front,right,1,1
+46,cha mh838,rear,left,1,1
+46,cha mh838,rear,right,1,1
+74,cha m1352,front,left,0,5
+74,cha m1352,front,right,0,5
+74,cha m1352,rear,left,0,5
+74,cha m1352,rear,right,0,5
+75,cha m1352,front,left,0,5
+75,cha m1352,front,right,0,5
+75,cha m1352,rear,left,0,5
+75,cha m1352,rear,right,0,5
+76,cha m1352,front,left,0,5
+76,cha m1352,front,right,0,5
+76,cha m1352,rear,left,0,5
+76,cha m1352,rear,right,0,5
+77,dahgp201,front,left,1,3
+77,dahgp201,front,right,1,3
+77,dahgp201,rear,left,1,3
+77,dahgp201,rear,right,1,3
+78,koz j111,front,left,0,3
+78,koz j111,front,right,0,3
+78,koz j111,rear,left,0,3
+78,koz j111,rear,right,0,3
+79,koz j111,front,left,0,3
+79,koz j111,front,right,0,3
+79,koz j111,rear,left,0,3
+79,koz j111,rear,right,0,3
+80,koz j111,front,left,0,3
+80,koz j111,front,right,0,3
+80,koz j111,rear,left,0,3
+80,koz j111,rear,right,0,3
+81,koz j111,front,left,0,3
+81,koz j111,front,right,0,3
+81,koz j111,rear,left,0,3
+81,koz j111,rear,right,0,3
+82,koz j111,front,left,0,3
+82,koz j111,front,right,0,3
+82,koz j111,rear,left,0,3
+82,koz j111,rear,right,0,3
+83,koz j111,front,left,0,3
+83,koz j111,front,right,0,3
+83,koz j111,rear,left,0,3
+83,koz j111,rear,right,0,3
+84,koz j111,front,left,0,3
+84,koz j111,front,right,0,3
+84,koz j111,rear,left,0,3
+84,koz j111,rear,right,0,3
+85,koz j111,front,left,0,3
+85,koz j111,front,right,0,3
+85,koz j111,rear,left,0,3
+85,koz j111,rear,right,0,3
+86,koz j111,front,left,0,3
+86,koz j111,front,right,0,3
+86,koz j111,rear,left,0,3
+86,koz j111,rear,right,0,3
+87,koz j111,front,left,0,3
+87,koz j111,front,right,0,3
+87,koz j111,rear,left,0,3
+87,koz j111,rear,right,0,3
+100,koz j111,front,left,0,3
+100,koz j111,front,right,0,3
+100,koz j111,rear,left,0,3
+100,koz j111,rear,right,0,3
+101,koz j111,front,left,0,3
+101,koz j111,front,right,0,3
+101,koz j111,rear,left,0,3
+101,koz j111,rear,right,0,3
+102,koz j111,front,left,0,3
+102,koz j111,front,right,0,3
+102,koz j111,rear,left,0,3
+102,koz j111,rear,right,0,3
+103,koz j111,front,left,0,3
+103,koz j111,front,right,0,3
+103,koz j111,rear,left,0,3
+103,koz j111,rear,right,0,3
+104,koz j111,front,left,0,3
+104,koz j111,front,right,0,3
+104,koz j111,rear,left,0,3
+104,koz j111,rear,right,0,3
+105,koz j111,front,left,0,3
+105,koz j111,front,right,0,3
+105,koz j111,rear,left,0,3
+105,koz j111,rear,right,0,3
+106,koz j111,front,left,0,3
+106,koz j111,front,right,0,3
+106,koz j111,rear,left,0,3
+106,koz j111,rear,right,0,3
+107,koz j111,front,left,0,3
+107,koz j111,front,right,0,3
+107,koz j111,rear,left,0,3
+107,koz j111,rear,right,0,3
+108,koz j111,front,left,0,3
+108,koz j111,front,right,0,3
+108,koz j111,rear,left,0,3
+108,koz j111,rear,right,0,3
+113,mohammad auto,front,left,0,4
+113,mohammad auto,front,right,0,4
+113,mohammad auto,rear,left,0,4
+113,mohammad auto,rear,right,0,4
+117,dahgp201,front,left,1,3
+117,dahgp201,front,right,1,3
+117,dahgp201,rear,left,1,3
+117,dahgp201,rear,right,1,3
+118,dahgp201,front,left,1,3
+118,dahgp201,front,right,1,3
+118,dahgp201,rear,left,1,3
+118,dahgp201,rear,right,1,3
+119,dahgp201,front,left,1,3
+119,dahgp201,front,right,1,3
+119,dahgp201,rear,left,1,3
+119,dahgp201,rear,right,1,3
+120,mued84h,front,left,1,1
+120,mued84h,front,right,1,1
+120,mued84h,rear,left,1,1
+120,mued84h,rear,right,1,1
+121,mued84h,front,left,1,1
+121,mued84h,front,right,1,1
+121,mued84h,rear,left,1,1
+121,mued84h,rear,right,1,1
+122,mued84h,front,left,1,1
+122,mued84h,front,right,1,1
+122,mued84h,rear,left,1,1
+122,mued84h,rear,right,1,1
+123,mued84h,front,left,1,1
+123,mued84h,front,right,1,1
+123,mued84h,rear,left,1,1
+123,mued84h,rear,right,1,1
+124,mued84h,front,left,1,1
+124,mued84h,front,right,1,1
+124,mued84h,rear,left,1,1
+124,mued84h,rear,right,1,1
+126,mn jr110,front,left,1,4
+126,mn jr110,front,right,1,4
+126,mn jr110,rear,left,1,4
+126,mn jr110,rear,right,1,4
+127,la zy251,front,left,1,3
+127,la zy251,front,right,1,3
+127,la zy251,rear,left,1,3
+127,la zy251,rear,right,1,3
+128,la zy251,front,left,1,3
+128,la zy251,front,right,1,3
+128,la zy251,rear,left,1,3
+128,la zy251,rear,right,1,3
+129,la zy251,front,left,1,3
+129,la zy251,front,right,1,3
+129,la zy251,rear,left,1,3
+129,la zy251,rear,right,1,3
+130,la zy251,front,left,1,3
+130,la zy251,front,right,1,3
+130,la zy251,rear,left,1,3
+130,la zy251,rear,right,1,3
+131,la zy251,front,left,0,3
+131,la zy251,front,right,0,3
+131,la zy251,rear,left,1,3
+131,la zy251,rear,right,1,3
+132,la zy251,front,left,1,3
+132,la zy251,front,right,1,3
+132,la zy251,rear,left,1,3
+132,la zy251,rear,right,1,3
+156,wrc polo,front,left,1,5
+156,wrc polo,front,right,1,5
+156,wrc polo,rear,left,1,5
+156,wrc polo,rear,right,1,5
+157,wrc polo,front,left,1,5
+157,wrc polo,front,right,1,5
+157,wrc polo,rear,left,1,5
+157,wrc polo,rear,right,1,5
+158,cobra,front,left,1,1
+158,cobra,front,right,1,1
+158,cobra,rear,left,1,1
+158,cobra,rear,right,1,1
+159,cobra,front,left,1,1
+159,cobra,front,right,1,1
+159,cobra,rear,left,1,1
+159,cobra,rear,right,1,1
+161,cobra,front,left,1,1
+161,cobra,front,right,1,1
+161,cobra,rear,left,1,1
+161,cobra,rear,right,1,1
+165,mued84h,front,left,1,1
+165,mued84h,front,right,1,1
+165,mued84h,rear,left,1,1
+165,mued84h,rear,right,1,1
+169,ro cy 855,front,left,1,2
+169,ro cy 855,front,right,1,2
+169,ro cy 855,rear,left,0,2
+169,ro cy 855,rear,right,1,2
+170,ro cy 855,front,left,1,2
+170,ro cy 855,front,right,1,2
+170,ro cy 855,rear,left,1,2
+170,ro cy 855,rear,right,1,2
+171,ro cy 855,front,left,1,2
+171,ro cy 855,front,right,1,2
+171,ro cy 855,rear,left,1,2
+171,ro cy 855,rear,right,1,2
+172,ro cy 855,front,left,0,2
+172,ro cy 855,front,right,0,2
+172,ro cy 855,rear,left,1,2
+172,ro cy 855,rear,right,1,2
+173,ro cy 855,front,left,1,2
+173,ro cy 855,front,right,1,2
+173,ro cy 855,rear,left,1,2
+173,ro cy 855,rear,right,1,2
+174,ro cy 855,front,left,1,2
+174,ro cy 855,front,right,1,2
+174,ro cy 855,rear,left,1,2
+174,ro cy 855,rear,right,1,2
+175,ro cy 855,front,left,1,2
+175,ro cy 855,front,right,1,2
+175,ro cy 855,rear,left,1,2
+175,ro cy 855,rear,right,1,2
+176,ro cy 855,front,left,1,2
+176,ro cy 855,front,right,1,2
+176,ro cy 855,rear,left,1,2
+176,ro cy 855,rear,right,1,2
+177,cobra,front,left,1,1
+177,cobra,front,right,1,1
+177,cobra,rear,left,1,1
+177,cobra,rear,right,1,1
+183,rt mm10,front,left,0,2
+183,rt mm10,front,right,0,2
+183,rt mm10,rear,left,1,2
+183,rt mm10,rear,right,1,2
+184,mi br5200,front,left,0,2
+184,mi br5200,front,right,0,2
+184,mi br5200,rear,left,0,2
+184,mi br5200,rear,right,0,2
+185,mi br5200,front,left,0,2
+185,mi br5200,front,right,0,2
+185,mi br5200,rear,left,0,2
+185,mi br5200,rear,right,0,2
+186,mi br5200,front,left,0,2
+186,mi br5200,front,right,0,2
+186,mi br5200,rear,left,0,2
+186,mi br5200,rear,right,0,2
+187,unnamed a,front,left,0,5
+187,unnamed a,front,right,0,5
+187,unnamed a,rear,left,1,5
+187,unnamed a,rear,right,1,5
+188,unnamed a,front,left,1,5
+188,unnamed a,front,right,1,5
+188,unnamed a,rear,left,1,5
+188,unnamed a,rear,right,1,5
+189,mi br2500,front,left,1,2
+189,mi br2500,front,right,1,2
+189,mi br2500,rear,left,1,2
+189,mi br2500,rear,right,1,2
+190,mi br2500,front,left,0,2
+190,mi br2500,front,right,0,2
+190,mi br2500,rear,left,0,2
+190,mi br2500,rear,right,0,2
+191,mi br2500,front,left,1,2
+191,mi br2500,front,right,1,2
+191,mi br2500,rear,left,1,2
+191,mi br2500,rear,right,1,2
+192,mi br2500,front,left,0,2
+192,mi br2500,front,right,0,2
+192,mi br2500,rear,left,0,2
+192,mi br2500,rear,right,0,2
+193,mi br2500,front,left,0,2
+193,mi br2500,front,right,0,2
+193,mi br2500,rear,left,0,2
+193,mi br2500,rear,right,0,2
+196,andy bmw m3,front,left,1,2
+196,andy bmw m3,front,right,1,2
+196,andy bmw m3,rear,left,1,2
+196,andy bmw m3,rear,right,1,2
+199,andy bmw m3,front,left,1,2
+199,andy bmw m3,front,right,1,2
+199,andy bmw m3,rear,left,1,2
+199,andy bmw m3,rear,right,1,2
+200,andy bmw m3,front,left,1,2
+200,andy bmw m3,front,right,1,2
+200,andy bmw m3,rear,left,1,2
+200,andy bmw m3,rear,right,1,2
+201,andy bmw m3,front,left,1,2
+201,andy bmw m3,front,right,1,2
+201,andy bmw m3,rear,left,1,2
+201,andy bmw m3,rear,right,1,2
+202,andy bmw m3,front,left,1,2
+202,andy bmw m3,front,right,1,2
+202,andy bmw m3,rear,left,1,2
+202,andy bmw m3,rear,right,1,2
+203,andy bmw m3,front,left,1,2
+203,andy bmw m3,front,right,1,2
+203,andy bmw m3,rear,left,1,2
+203,andy bmw m3,rear,right,1,2
+204,andy bmw m3,front,left,1,2
+204,andy bmw m3,front,right,1,2
+204,andy bmw m3,rear,left,1,2
+204,andy bmw m3,rear,right,1,2
+205,andy bmw m3,front,left,1,2
+205,andy bmw m3,front,right,1,2
+205,andy bmw m3,rear,left,1,2
+205,andy bmw m3,rear,right,1,2
+206,subaru impreza,front,left,0,3
+206,subaru impreza,front,right,0,3
+206,subaru impreza,rear,left,0,3
+206,subaru impreza,rear,right,0,3
+207,andy bmw m3,front,left,1,2
+207,andy bmw m3,front,right,1,2
+207,andy bmw m3,rear,left,1,2
+207,andy bmw m3,rear,right,1,2
+208,andy bmw m3,front,left,0,2
+208,andy bmw m3,front,right,0,2
+208,andy bmw m3,rear,left,0,2
+208,andy bmw m3,rear,right,0,2
+209,andy bmw m3,front,left,1,2
+209,andy bmw m3,front,right,1,2
+209,andy bmw m3,rear,left,1,2
+209,andy bmw m3,rear,right,1,2
+210,bmw e36 compact,front,left,0,2
+210,bmw e36 compact,front,right,0,2
+210,bmw e36 compact,rear,left,1,2
+210,bmw e36 compact,rear,right,1,2
+211,bmw e36 compact,front,left,0,2
+211,bmw e36 compact,front,right,0,2
+211,bmw e36 compact,rear,left,1,2
+211,bmw e36 compact,rear,right,1,2
+212,bmw e36 compact,front,left,0,2
+212,bmw e36 compact,front,right,0,2
+212,bmw e36 compact,rear,left,1,2
+212,bmw e36 compact,rear,right,1,2
+213,bmw e36 compact,front,left,0,2
+213,bmw e36 compact,front,right,0,2
+213,bmw e36 compact,rear,left,1,2
+213,bmw e36 compact,rear,right,1,2
+214,bmw e36 compact,front,left,0,2
+214,bmw e36 compact,front,right,0,2
+214,bmw e36 compact,rear,left,1,2
+214,bmw e36 compact,rear,right,1,2
+215,bmw e36 compact,front,left,0,2
+215,bmw e36 compact,front,right,0,2
+215,bmw e36 compact,rear,left,1,2
+215,bmw e36 compact,rear,right,1,2
+216,bmw e36 compact,front,left,0,2
+216,bmw e36 compact,front,right,0,2
+216,bmw e36 compact,rear,left,1,2
+216,bmw e36 compact,rear,right,1,2
+217,subaru impreza,front,left,0,3
+217,subaru impreza,front,right,0,3
+217,subaru impreza,rear,left,0,3
+217,subaru impreza,rear,right,0,3
+218,subaru impreza,front,left,0,3
+218,subaru impreza,front,right,0,3
+218,subaru impreza,rear,left,0,3
+218,subaru impreza,rear,right,0,3
+219,subaru impreza,front,left,0,3
+219,subaru impreza,front,right,0,3
+219,subaru impreza,rear,left,1,3
+219,subaru impreza,rear,right,1,3
+220,subaru impreza,front,left,0,3
+220,subaru impreza,front,right,0,3
+220,subaru impreza,rear,left,1,3
+220,subaru impreza,rear,right,1,3
+222,subaru impreza,front,left,1,3
+222,subaru impreza,front,right,1,3
+222,subaru impreza,rear,left,1,3
+222,subaru impreza,rear,right,1,3
+223,bmw e36 compact,front,left,0,2
+223,bmw e36 compact,front,right,0,2
+223,bmw e36 compact,rear,left,1,2
+223,bmw e36 compact,rear,right,1,2
+224,bmw e36 compact,front,left,0,2
+224,bmw e36 compact,front,right,0,2
+224,bmw e36 compact,rear,left,1,2
+224,bmw e36 compact,rear,right,1,2
+225,subaru impreza,front,left,0,3
+225,subaru impreza,front,right,0,3
+225,subaru impreza,rear,left,0,3
+225,subaru impreza,rear,right,0,3
+226,subaru impreza,front,left,0,3
+226,subaru impreza,front,right,0,3
+226,subaru impreza,rear,left,0,3
+226,subaru impreza,rear,right,0,3
+227,subaru impreza,front,left,0,3
+227,subaru impreza,front,right,0,3
+227,subaru impreza,rear,left,0,3
+227,subaru impreza,rear,right,0,3
+228,subaru impreza,front,left,0,3
+228,subaru impreza,front,right,0,3
+228,subaru impreza,rear,left,0,3
+228,subaru impreza,rear,right,0,3
+229,subaru impreza,front,left,0,3
+229,subaru impreza,front,right,0,3
+229,subaru impreza,rear,left,0,3
+229,subaru impreza,rear,right,0,3
+230,subaru impreza,front,left,0,3
+230,subaru impreza,front,right,0,3
+230,subaru impreza,rear,left,0,3
+230,subaru impreza,rear,right,0,3
+231,subaru impreza,front,left,0,3
+231,subaru impreza,front,right,0,3
+231,subaru impreza,rear,left,0,3
+231,subaru impreza,rear,right,0,3
+232,subaru impreza,front,left,0,3
+232,subaru impreza,front,right,0,3
+232,subaru impreza,rear,left,0,3
+232,subaru impreza,rear,right,0,3
+233,subaru impreza,front,left,0,3
+233,subaru impreza,front,right,0,3
+233,subaru impreza,rear,left,0,3
+233,subaru impreza,rear,right,0,3
+235,andy bmw m3,front,left,1,2
+235,andy bmw m3,front,right,1,2
+235,andy bmw m3,rear,left,1,2
+235,andy bmw m3,rear,right,1,2
+236,andy bmw m3,front,left,1,2
+236,andy bmw m3,front,right,1,2
+236,andy bmw m3,rear,left,1,2
+236,andy bmw m3,rear,right,1,2
+237,bmw 530d e61,front,left,0,5
+237,bmw 530d e61,front,right,0,5
+237,bmw 530d e61,rear,left,0,5
+237,bmw 530d e61,rear,right,0,5
+238,bmw 530d e61,front,left,0,5
+238,bmw 530d e61,front,right,0,5
+238,bmw 530d e61,rear,left,0,5
+238,bmw 530d e61,rear,right,0,5
+239,bmw 530d e61,front,left,0,5
+239,bmw 530d e61,front,right,0,5
+239,bmw 530d e61,rear,left,0,5
+239,bmw 530d e61,rear,right,0,5
+240,bmw 530d e61,front,left,0,5
+240,bmw 530d e61,front,right,0,5
+240,bmw 530d e61,rear,left,0,5
+240,bmw 530d e61,rear,right,0,5
+241,bmw 530d e61,front,left,0,5
+241,bmw 530d e61,front,right,0,5
+241,bmw 530d e61,rear,left,0,5
+241,bmw 530d e61,rear,right,0,5
+242,bmw 530d e61,front,left,0,5
+242,bmw 530d e61,front,right,0,5
+242,bmw 530d e61,rear,left,0,5
+242,bmw 530d e61,rear,right,0,5
+243,bmw 530d e61,front,left,0,5
+243,bmw 530d e61,front,right,0,5
+243,bmw 530d e61,rear,left,0,5
+243,bmw 530d e61,rear,right,0,5
+244,bmw 530d e61,front,left,0,5
+244,bmw 530d e61,front,right,0,5
+244,bmw 530d e61,rear,left,0,5
+244,bmw 530d e61,rear,right,0,5
+245,bmw 530d e61,front,left,0,5
+245,bmw 530d e61,front,right,0,5
+245,bmw 530d e61,rear,left,0,5
+245,bmw 530d e61,rear,right,0,5
+246,subaru impreza,front,left,0,3
+246,subaru impreza,front,right,0,3
+246,subaru impreza,rear,left,0,3
+246,subaru impreza,rear,right,0,3
+247,cobra,front,left,1,1
+247,cobra,front,right,1,1
+247,cobra,rear,left,1,1
+247,cobra,rear,right,1,1
+248,cobra,front,left,1,1
+248,cobra,front,right,1,1
+248,cobra,rear,left,1,1
+248,cobra,rear,right,1,1
+249,cobra,front,left,0,1
+249,cobra,front,right,0,1
+249,cobra,rear,left,1,1
+249,cobra,rear,right,1,1
+250,cobra,front,left,1,1
+250,cobra,front,right,1,1
+250,cobra,rear,left,1,1
+250,cobra,rear,right,1,1
+252,wrc polo,front,left,1,5
+252,wrc polo,front,right,1,5
+252,wrc polo,rear,left,1,5
+252,wrc polo,rear,right,1,5
+253,wrc polo,front,left,1,5
+253,wrc polo,front,right,1,5
+253,wrc polo,rear,left,1,5
+253,wrc polo,rear,right,1,5
+254,wrc polo,front,left,1,5
+254,wrc polo,front,right,1,5
+254,wrc polo,rear,left,1,5
+254,wrc polo,rear,right,1,5
+255,wrc polo,front,left,1,5
+255,wrc polo,front,right,1,5
+255,wrc polo,rear,left,1,5
+255,wrc polo,rear,right,1,5
+272,mu br 5200,front,left,0,5
+272,mu br 5200,front,right,0,5
+272,mu br 5200,rear,left,0,5
+272,mu br 5200,rear,right,0,5
+277,dah le 34,front,left,1,1
+277,dah le 34,front,right,1,1
+277,dah le 34,rear,left,1,1
+277,dah le 34,rear,right,1,1
+279,dah le 34,front,left,1,1
+279,dah le 34,front,right,1,1
+279,dah le 34,rear,left,1,1
+279,dah le 34,rear,right,1,1
+281,mu br 5200,front,left,0,5
+281,mu br 5200,front,right,0,5
+281,mu br 5200,rear,left,0,5
+281,mu br 5200,rear,right,0,5
+282,mu br 5200,front,left,0,5
+282,mu br 5200,front,right,0,5
+282,mu br 5200,rear,left,0,5
+282,mu br 5200,rear,right,0,5
+283,mu br 5200,front,left,0,5
+283,mu br 5200,front,right,0,5
+283,mu br 5200,rear,left,0,5
+283,mu br 5200,rear,right,0,5
+342,dah le 34,front,left,1,1
+342,dah le 34,front,right,1,1
+342,dah le 34,rear,left,1,1
+342,dah le 34,rear,right,1,1
+347,ducato,front,left,0,2
+347,ducato,front,right,0,2
+347,ducato,rear,left,0,2
+347,ducato,rear,right,0,2
+348,ducato,front,left,0,2
+348,ducato,front,right,0,2
+348,ducato,rear,left,0,2
+348,ducato,rear,right,0,2
+349,ducato,front,left,0,2
+349,ducato,front,right,0,2
+349,ducato,rear,left,0,2
+349,ducato,rear,right,0,2
+350,ducato,front,left,0,2
+350,ducato,front,right,0,2
+350,ducato,rear,left,0,2
+350,ducato,rear,right,0,2
+351,ducato,front,left,0,2
+351,ducato,front,right,0,2
+351,ducato,rear,left,0,2
+351,ducato,rear,right,0,2
+352,ducato,front,left,0,2
+352,ducato,front,right,0,2
+352,ducato,rear,left,0,2
+352,ducato,rear,right,0,2
+353,ducato,front,left,0,2
+353,ducato,front,right,0,2
+353,ducato,rear,left,0,2
+353,ducato,rear,right,0,2
+354,ducato,front,left,0,2
+354,ducato,front,right,0,2
+354,ducato,rear,left,0,2
+354,ducato,rear,right,0,2
+355,ducato,front,left,0,2
+355,ducato,front,right,0,2
+355,ducato,rear,left,0,2
+355,ducato,rear,right,0,2
+356,ducato,front,left,1,2
+356,ducato,front,right,1,2
+356,ducato,rear,left,0,2
+356,ducato,rear,right,0,2
+357,ducato,front,left,0,2
+357,ducato,front,right,0,2
+357,ducato,rear,left,0,2
+357,ducato,rear,right,0,2
+358,ducato,front,left,0,2
+358,ducato,front,right,0,2
+358,ducato,rear,left,0,2
+358,ducato,rear,right,0,2
+359,ducato,front,left,1,2
+359,ducato,front,right,0,2
+359,ducato,rear,left,0,2
+359,ducato,rear,right,0,2
+360,ducato,front,left,1,2
+360,ducato,front,right,0,2
+360,ducato,rear,left,0,2
+360,ducato,rear,right,0,2
+361,ducato,front,left,0,2
+361,ducato,front,right,0,2
+361,ducato,rear,left,0,2
+361,ducato,rear,right,0,2
+362,skoda company,front,left,0,4
+362,skoda company,front,right,0,4
+362,skoda company,rear,left,1,4
+362,skoda company,rear,right,1,4
+363,skoda company,front,left,1,4
+363,skoda company,front,right,0,4
+363,skoda company,rear,left,1,4
+363,skoda company,rear,right,1,4
+364,skoda company,front,left,1,4
+364,skoda company,front,right,0,4
+364,skoda company,rear,left,1,4
+364,skoda company,rear,right,1,4
+365,skoda company,front,left,0,4
+365,skoda company,front,right,0,4
+365,skoda company,rear,left,1,4
+365,skoda company,rear,right,1,4
+366,skoda company,front,left,0,4
+366,skoda company,front,right,0,4
+366,skoda company,rear,left,1,4
+366,skoda company,rear,right,1,4
+367,skoda company,front,left,1,4
+367,skoda company,front,right,1,4
+367,skoda company,rear,left,0,4
+367,skoda company,rear,right,0,4
+368,mercedes bus 317,front,left,0,4
+368,mercedes bus 317,front,right,0,4
+368,mercedes bus 317,rear,left,0,4
+368,mercedes bus 317,rear,right,0,4
+369,mercedes bus 317,front,left,0,4
+369,mercedes bus 317,front,right,0,4
+369,mercedes bus 317,rear,left,0,4
+369,mercedes bus 317,rear,right,0,4
+370,mercedes bus 317,front,left,0,4
+370,mercedes bus 317,front,right,0,4
+370,mercedes bus 317,rear,left,0,4
+370,mercedes bus 317,rear,right,0,4
+371,mercedes bus 317,front,left,0,4
+371,mercedes bus 317,front,right,0,4
+371,mercedes bus 317,rear,left,0,4
+371,mercedes bus 317,rear,right,0,4
+373,mercedes bus 317,front,left,0,4
+373,mercedes bus 317,front,right,0,4
+373,mercedes bus 317,rear,left,0,4
+373,mercedes bus 317,rear,right,0,4
+374,mercedes bus 317,front,left,0,4
+374,mercedes bus 317,front,right,0,4
+374,mercedes bus 317,rear,left,0,4
+374,mercedes bus 317,rear,right,0,4
+375,mercedes bus 317,front,left,0,4
+375,mercedes bus 317,front,right,0,4
+375,mercedes bus 317,rear,left,0,4
+375,mercedes bus 317,rear,right,0,4
+377,mercedes bus 317,front,left,0,4
+377,mercedes bus 317,front,right,0,4
+377,mercedes bus 317,rear,left,0,4
+377,mercedes bus 317,rear,right,0,4
+378,mercedes bus 317,front,left,0,4
+378,mercedes bus 317,front,right,0,4
+378,mercedes bus 317,rear,left,0,4
+378,mercedes bus 317,rear,right,0,4
+379,mercedes bus 317,front,left,0,4
+379,mercedes bus 317,front,right,0,4
+379,mercedes bus 317,rear,left,0,4
+379,mercedes bus 317,rear,right,0,4
+380,mercedes bus 317,front,left,0,4
+380,mercedes bus 317,front,right,0,4
+380,mercedes bus 317,rear,left,0,4
+380,mercedes bus 317,rear,right,0,4
+381,kadett,front,left,1,5
+381,kadett,front,right,1,5
+381,kadett,rear,left,1,5
+381,kadett,rear,right,1,5
+382,kadett,front,left,1,5
+382,kadett,front,right,1,5
+382,kadett,rear,left,1,5
+382,kadett,rear,right,1,5
+383,kadett,front,left,1,5
+383,kadett,front,right,1,5
+383,kadett,rear,left,1,5
+383,kadett,rear,right,1,5
+384,kadett,front,left,1,5
+384,kadett,front,right,1,5
+384,kadett,rear,left,1,5
+384,kadett,rear,right,1,5
+385,kadett,front,left,1,5
+385,kadett,front,right,1,5
+385,kadett,rear,left,1,5
+385,kadett,rear,right,1,5
+386,unnamed f,front,left,0,5
+386,unnamed f,front,right,0,5
+386,unnamed f,rear,left,1,5
+386,unnamed f,rear,right,1,5
+387,ducato,front,left,0,2
+387,ducato,front,right,0,2
+387,ducato,rear,left,0,2
+387,ducato,rear,right,0,2
+388,ducato,front,left,0,2
+388,ducato,front,right,0,2
+388,ducato,rear,left,0,2
+388,ducato,rear,right,0,2
+389,ducato,front,left,1,2
+389,ducato,front,right,1,2
+389,ducato,rear,left,0,2
+389,ducato,rear,right,0,2
+390,ducato,front,left,1,2
+390,ducato,front,right,1,2
+390,ducato,rear,left,0,2
+390,ducato,rear,right,0,2
+391,ducato,front,left,0,2
+391,ducato,front,right,0,2
+391,ducato,rear,left,0,2
+391,ducato,rear,right,0,2
+392,ducato,front,left,0,2
+392,ducato,front,right,0,2
+392,ducato,rear,left,0,2
+392,ducato,rear,right,0,2
+393,ducato,front,left,0,2
+393,ducato,front,right,0,2
+393,ducato,rear,left,0,2
+393,ducato,rear,right,0,2
+394,ducato,front,left,0,2
+394,ducato,front,right,0,2
+394,ducato,rear,left,0,2
+394,ducato,rear,right,0,2
+395,ducato,front,left,1,2
+395,ducato,front,right,1,2
+395,ducato,rear,left,0,2
+395,ducato,rear,right,0,2
+396,ducato,front,left,0,2
+396,ducato,front,right,0,2
+396,ducato,rear,left,0,2
+396,ducato,rear,right,0,2
+397,ducato,front,left,0,2
+397,ducato,front,right,0,2
+397,ducato,rear,left,0,2
+397,ducato,rear,right,0,2
+398,ducato,front,left,0,2
+398,ducato,front,right,0,2
+398,ducato,rear,left,0,2
+398,ducato,rear,right,0,2
+399,ducato,front,left,0,2
+399,ducato,front,right,0,2
+399,ducato,rear,left,0,2
+399,ducato,rear,right,0,2
+400,ducato,front,left,0,2
+400,ducato,front,right,0,2
+400,ducato,rear,left,0,2
+400,ducato,rear,right,0,2
+401,mercedes bus 317,front,left,0,4
+401,mercedes bus 317,front,right,0,4
+401,mercedes bus 317,rear,left,0,4
+401,mercedes bus 317,rear,right,0,4
+402,mercedes bus 317,front,left,0,4
+402,mercedes bus 317,front,right,0,4
+402,mercedes bus 317,rear,left,0,4
+402,mercedes bus 317,rear,right,0,4
+403,mercedes bus 317,front,left,0,4
+403,mercedes bus 317,front,right,0,4
+403,mercedes bus 317,rear,left,0,4
+403,mercedes bus 317,rear,right,0,4
+405,mercedes bus 317,front,left,0,4
+405,mercedes bus 317,front,right,0,4
+405,mercedes bus 317,rear,left,0,4
+405,mercedes bus 317,rear,right,0,4
+406,mercedes bus 317,front,left,0,4
+406,mercedes bus 317,front,right,0,4
+406,mercedes bus 317,rear,left,0,4
+406,mercedes bus 317,rear,right,0,4
+407,mercedes bus 317,front,left,0,4
+407,mercedes bus 317,front,right,0,4
+407,mercedes bus 317,rear,left,0,4
+407,mercedes bus 317,rear,right,0,4
+408,mercedes bus 317,front,left,0,4
+408,mercedes bus 317,front,right,0,4
+408,mercedes bus 317,rear,left,0,4
+408,mercedes bus 317,rear,right,0,4
+409,mercedes bus 317,front,left,0,4
+409,mercedes bus 317,front,right,0,4
+409,mercedes bus 317,rear,left,0,4
+409,mercedes bus 317,rear,right,0,4
+410,mercedes bus 317,front,left,0,4
+410,mercedes bus 317,front,right,0,4
+410,mercedes bus 317,rear,left,0,4
+410,mercedes bus 317,rear,right,0,4
+411,mercedes bus 317,front,left,0,4
+411,mercedes bus 317,front,right,0,4
+411,mercedes bus 317,rear,left,0,4
+411,mercedes bus 317,rear,right,0,4
+423,ro cy 855,front,left,0,2
+423,ro cy 855,front,right,0,2
+423,ro cy 855,rear,left,0,2
+423,ro cy 855,rear,right,0,2
+424,ro cy 855,front,left,1,2
+424,ro cy 855,front,right,1,2
+424,ro cy 855,rear,left,1,2
+424,ro cy 855,rear,right,1,2
+425,ro cy 855,front,left,1,2
+425,ro cy 855,front,right,1,2
+425,ro cy 855,rear,left,1,2
+425,ro cy 855,rear,right,1,2
+426,ro cy 855,front,left,1,2
+426,ro cy 855,front,right,1,2
+426,ro cy 855,rear,left,1,2
+426,ro cy 855,rear,right,1,2
+427,ro cy 855,front,left,0,2
+427,ro cy 855,front,right,0,2
+427,ro cy 855,rear,left,1,2
+427,ro cy 855,rear,right,1,2
+428,ro cy 855,front,left,0,2
+428,ro cy 855,front,right,0,2
+428,ro cy 855,rear,left,0,2
+428,ro cy 855,rear,right,0,2
+429,ro cy 855,front,left,0,2
+429,ro cy 855,front,right,0,2
+429,ro cy 855,rear,left,0,2
+429,ro cy 855,rear,right,0,2
+430,ro cy 855,front,left,0,2
+430,ro cy 855,front,right,0,2
+430,ro cy 855,rear,left,0,2
+430,ro cy 855,rear,right,0,2
+431,ro cy 855,front,left,0,2
+431,ro cy 855,front,right,0,2
+431,ro cy 855,rear,left,1,2
+431,ro cy 855,rear,right,1,2
+432,ro cy 855,front,left,0,2
+432,ro cy 855,front,right,0,2
+432,ro cy 855,rear,left,0,2
+432,ro cy 855,rear,right,0,2
+433,ro cy 855,front,left,0,2
+433,ro cy 855,front,right,1,2
+433,ro cy 855,rear,left,1,2
+433,ro cy 855,rear,right,1,2
+434,ro cy 855,front,left,1,2
+434,ro cy 855,front,right,1,2
+434,ro cy 855,rear,left,1,2
+434,ro cy 855,rear,right,1,2
+435,ro cy 855,front,left,1,2
+435,ro cy 855,front,right,1,2
+435,ro cy 855,rear,left,1,2
+435,ro cy 855,rear,right,1,2
+436,mu br 5200,front,left,1,5
+436,mu br 5200,front,right,1,5
+436,mu br 5200,rear,left,1,5
+436,mu br 5200,rear,right,1,5
+437,mu br 5200,front,left,0,5
+437,mu br 5200,front,right,0,5
+437,mu br 5200,rear,left,1,5
+437,mu br 5200,rear,right,1,5
+438,mu br 5200,front,left,0,5
+438,mu br 5200,front,right,0,5
+438,mu br 5200,rear,left,0,5
+438,mu br 5200,rear,right,0,5
+439,mu br 5200,front,left,0,5
+439,mu br 5200,front,right,0,5
+439,mu br 5200,rear,left,0,5
+439,mu br 5200,rear,right,0,5
+440,mu br 5200,front,left,0,5
+440,mu br 5200,front,right,0,5
+440,mu br 5200,rear,left,0,5
+440,mu br 5200,rear,right,0,5
+441,mu br 5200,front,left,0,5
+441,mu br 5200,front,right,1,5
+441,mu br 5200,rear,left,0,5
+441,mu br 5200,rear,right,0,5
+442,mu br 5200,front,left,0,5
+442,mu br 5200,front,right,0,5
+442,mu br 5200,rear,left,0,5
+442,mu br 5200,rear,right,0,5
+443,mu br 5200,front,left,0,5
+443,mu br 5200,front,right,0,5
+443,mu br 5200,rear,left,0,5
+443,mu br 5200,rear,right,0,5
+444,mu br 5200,front,left,0,5
+444,mu br 5200,front,right,0,5
+444,mu br 5200,rear,left,0,5
+444,mu br 5200,rear,right,0,5
+445,mu br 5200,front,left,0,5
+445,mu br 5200,front,right,0,5
+445,mu br 5200,rear,left,0,5
+445,mu br 5200,rear,right,0,5
+446,mu br 5200,front,left,0,5
+446,mu br 5200,front,right,0,5
+446,mu br 5200,rear,left,0,5
+446,mu br 5200,rear,right,0,5
+447,mu br 5200,front,left,1,5
+447,mu br 5200,front,right,1,5
+447,mu br 5200,rear,left,1,5
+447,mu br 5200,rear,right,1,5
+448,mu br 5200,front,left,0,5
+448,mu br 5200,front,right,0,5
+448,mu br 5200,rear,left,0,5
+448,mu br 5200,rear,right,0,5
+449,mu br 5200,front,left,0,5
+449,mu br 5200,front,right,0,5
+449,mu br 5200,rear,left,0,5
+449,mu br 5200,rear,right,0,5
+450,mu br 5200,front,left,0,5
+450,mu br 5200,front,right,0,5
+450,mu br 5200,rear,left,0,5
+450,mu br 5200,rear,right,0,5
+451,mu br 5200,front,left,0,5
+451,mu br 5200,front,right,0,5
+451,mu br 5200,rear,left,0,5
+451,mu br 5200,rear,right,0,5
+452,mu br 5200,front,left,1,5
+452,mu br 5200,front,right,1,5
+452,mu br 5200,rear,left,1,5
+452,mu br 5200,rear,right,1,5
+453,mu br 5200,front,left,0,5
+453,mu br 5200,front,right,0,5
+453,mu br 5200,rear,left,0,5
+453,mu br 5200,rear,right,0,5
+454,mu br 5200,front,left,0,5
+454,mu br 5200,front,right,0,5
+454,mu br 5200,rear,left,0,5
+454,mu br 5200,rear,right,0,5
+455,mu br 5200,front,left,0,5
+455,mu br 5200,front,right,0,5
+455,mu br 5200,rear,left,0,5
+455,mu br 5200,rear,right,0,5
+465,ravenol,front,left,1,1
+465,ravenol,front,right,1,1
+465,ravenol,rear,left,1,1
+465,ravenol,rear,right,1,1
+466,ravenol,front,left,0,1
+466,ravenol,front,right,0,1
+466,ravenol,rear,left,0,1
+466,ravenol,rear,right,0,1
+467,ravenol,front,left,1,1
+467,ravenol,front,right,1,1
+467,ravenol,rear,left,1,1
+467,ravenol,rear,right,1,1
+468,ravenol,front,left,1,1
+468,ravenol,front,right,1,1
+468,ravenol,rear,left,1,1
+468,ravenol,rear,right,1,1
+469,ravenol,front,left,1,1
+469,ravenol,front,right,1,1
+469,ravenol,rear,left,1,1
+469,ravenol,rear,right,1,1
+535,jonny audi,front,left,0,4
+535,jonny audi,front,right,0,4
+535,jonny audi,rear,left,0,4
+535,jonny audi,rear,right,0,4
+536,jonny audi,front,left,0,4
+536,jonny audi,front,right,0,4
+536,jonny audi,rear,left,0,4
+536,jonny audi,rear,right,0,4
+539,jonny audi,front,left,0,4
+539,jonny audi,front,right,0,4
+539,jonny audi,rear,left,0,4
+539,jonny audi,rear,right,0,4
+540,jonny audi,front,left,0,4
+540,jonny audi,front,right,0,4
+540,jonny audi,rear,left,0,4
+540,jonny audi,rear,right,0,4
+541,jonny audi,front,left,0,4
+541,jonny audi,front,right,0,4
+541,jonny audi,rear,left,0,4
+541,jonny audi,rear,right,0,4
+542,jonny audi,front,left,0,4
+542,jonny audi,front,right,0,4
+542,jonny audi,rear,left,0,4
+542,jonny audi,rear,right,0,4
+543,jonny audi,front,left,0,4
+543,jonny audi,front,right,0,4
+543,jonny audi,rear,left,0,4
+543,jonny audi,rear,right,0,4
+544,jonny audi,front,left,0,4
+544,jonny audi,front,right,0,4
+544,jonny audi,rear,left,0,4
+544,jonny audi,rear,right,0,4
+545,jonny audi,front,left,0,4
+545,jonny audi,front,right,0,4
+545,jonny audi,rear,left,0,4
+545,jonny audi,rear,right,0,4
+546,jonny audi,front,left,0,4
+546,jonny audi,front,right,0,4
+546,jonny audi,rear,left,1,4
+546,jonny audi,rear,right,0,4
+547,jonny audi,front,left,0,4
+547,jonny audi,front,right,0,4
+547,jonny audi,rear,left,1,4
+547,jonny audi,rear,right,0,4
+548,jonny audi,front,left,0,4
+548,jonny audi,front,right,0,4
+548,jonny audi,rear,left,1,4
+548,jonny audi,rear,right,0,4
+549,jonny audi,front,left,0,4
+549,jonny audi,front,right,0,4
+549,jonny audi,rear,left,0,4
+549,jonny audi,rear,right,0,4
+550,jonny audi,front,left,0,4
+550,jonny audi,front,right,0,4
+550,jonny audi,rear,left,0,4
+550,jonny audi,rear,right,0,4
+562,paf h349,front,left,1,3
+562,paf h349,front,right,1,3
+562,paf h349,rear,left,1,3
+562,paf h349,rear,right,1,3
+563,koz sh7,front,left,0,5
+563,koz sh7,front,right,0,5
+563,koz sh7,rear,left,0,5
+563,koz sh7,rear,right,0,5
+564,ke am1969,front,left,0,2
+564,ke am1969,front,right,0,2
+564,ke am1969,rear,left,0,2
+564,ke am1969,rear,right,0,2
+565,ke am1969,front,left,0,2
+565,ke am1969,front,right,0,2
+565,ke am1969,rear,left,0,2
+565,ke am1969,rear,right,0,2
+577,unnamed g,front,left,1,1
+577,unnamed g,front,right,1,1
+577,unnamed g,rear,left,1,1
+577,unnamed g,rear,right,1,1
+578,lf m82,front,left,1,3
+578,lf m82,front,right,1,3
+578,lf m82,rear,left,1,3
+578,lf m82,rear,right,1,3
+579,lf m82,front,left,1,3
+579,lf m82,front,right,1,3
+579,lf m82,rear,left,1,3
+579,lf m82,rear,right,1,3
+580,lf m82,front,left,1,3
+580,lf m82,front,right,1,3
+580,lf m82,rear,left,1,3
+580,lf m82,rear,right,1,3
+581,lf m82,front,left,1,3
+581,lf m82,front,right,1,3
+581,lf m82,rear,left,1,3
+581,lf m82,rear,right,1,3
+582,lf m82,front,left,1,3
+582,lf m82,front,right,1,3
+582,lf m82,rear,left,1,3
+582,lf m82,rear,right,1,3
+583,unnamed d,front,left,1,2
+583,unnamed d,front,right,1,2
+583,unnamed d,rear,left,1,2
+583,unnamed d,rear,right,1,2
+584,unnamed d,front,left,1,2
+584,unnamed d,front,right,1,2
+584,unnamed d,rear,left,1,2
+584,unnamed d,rear,right,1,2
+587,dah ft87,front,left,1,1
+587,dah ft87,front,right,1,1
+587,dah ft87,rear,left,1,1
+587,dah ft87,rear,right,1,1
+588,deg vv330,front,left,1,5
+588,deg vv330,front,right,1,5
+588,deg vv330,rear,left,1,5
+588,deg vv330,rear,right,1,5
+589,deg vv330,front,left,1,5
+589,deg vv330,front,right,1,5
+589,deg vv330,rear,left,1,5
+589,deg vv330,rear,right,1,5
+590,bmw e36,front,left,1,4
+590,bmw e36,front,right,1,4
+590,bmw e36,rear,left,1,4
+590,bmw e36,rear,right,1,4
+591,bmw e36,front,left,0,4
+591,bmw e36,front,right,0,4
+591,bmw e36,rear,left,0,4
+591,bmw e36,rear,right,0,4
+592,bmw e36,front,left,1,4
+592,bmw e36,front,right,1,4
+592,bmw e36,rear,left,1,4
+592,bmw e36,rear,right,1,4
+593,bmw e36,front,left,1,4
+593,bmw e36,front,right,1,4
+593,bmw e36,rear,left,1,4
+593,bmw e36,rear,right,1,4
+594,bmw e36,front,left,1,4
+594,bmw e36,front,right,1,4
+594,bmw e36,rear,left,1,4
+594,bmw e36,rear,right,1,4
+595,bmw e36,front,left,0,4
+595,bmw e36,front,right,0,4
+595,bmw e36,rear,left,1,4
+595,bmw e36,rear,right,1,4
+596,bmw e36,front,left,0,4
+596,bmw e36,front,right,0,4
+596,bmw e36,rear,left,1,4
+596,bmw e36,rear,right,1,4
+597,bmw e36,front,left,0,4
+597,bmw e36,front,right,0,4
+597,bmw e36,rear,left,1,4
+597,bmw e36,rear,right,1,4
+598,bmw e36,front,left,0,4
+598,bmw e36,front,right,0,4
+598,bmw e36,rear,left,1,4
+598,bmw e36,rear,right,1,4
+599,bmw e36,front,left,1,4
+599,bmw e36,front,right,1,4
+599,bmw e36,rear,left,1,4
+599,bmw e36,rear,right,1,4
+600,bmw e36,front,left,1,4
+600,bmw e36,front,right,1,4
+600,bmw e36,rear,left,1,4
+600,bmw e36,rear,right,1,4
+601,bmw e36,front,left,1,4
+601,bmw e36,front,right,1,4
+601,bmw e36,rear,left,1,4
+601,bmw e36,rear,right,1,4
+602,bmw e36,front,left,1,4
+602,bmw e36,front,right,1,4
+602,bmw e36,rear,left,1,4
+602,bmw e36,rear,right,1,4
+603,bmw e36,front,left,1,4
+603,bmw e36,front,right,1,4
+603,bmw e36,rear,left,1,4
+603,bmw e36,rear,right,1,4
+604,vib z40,front,left,1,5
+604,vib z40,front,right,1,5
+604,vib z40,rear,left,1,5
+604,vib z40,rear,right,1,5
+605,vib hp3,front,left,0,3
+605,vib hp3,front,right,0,3
+605,vib hp3,rear,left,1,3
+605,vib hp3,rear,right,1,3
+606,vib hp3,front,left,0,3
+606,vib hp3,front,right,0,3
+606,vib hp3,rear,left,1,3
+606,vib hp3,rear,right,1,3
+607,vib hp3,front,left,1,3
+607,vib hp3,front,right,1,3
+607,vib hp3,rear,left,0,3
+607,vib hp3,rear,right,0,3
+608,vib hp3,front,left,0,3
+608,vib hp3,front,right,0,3
+608,vib hp3,rear,left,1,3
+608,vib hp3,rear,right,1,3
+609,vib hp3,front,left,0,3
+609,vib hp3,front,right,0,3
+609,vib hp3,rear,left,1,3
+609,vib hp3,rear,right,1,3
+610,klaus mini,front,left,1,4
+610,klaus mini,front,right,1,4
+610,klaus mini,rear,left,1,4
+610,klaus mini,rear,right,1,4
+611,klaus mini,front,left,1,4
+611,klaus mini,front,right,1,4
+611,klaus mini,rear,left,1,4
+611,klaus mini,rear,right,1,4
+612,klaus mini,front,left,1,4
+612,klaus mini,front,right,1,4
+612,klaus mini,rear,left,1,4
+612,klaus mini,rear,right,1,4
+613,klaus mini,front,left,1,4
+613,klaus mini,front,right,1,4
+613,klaus mini,rear,left,1,4
+613,klaus mini,rear,right,1,4
+614,klaus mini,front,left,1,4
+614,klaus mini,front,right,1,4
+614,klaus mini,rear,left,1,4
+614,klaus mini,rear,right,1,4
+615,klaus mini,front,left,1,4
+615,klaus mini,front,right,1,4
+615,klaus mini,rear,left,1,4
+615,klaus mini,rear,right,1,4
+616,klaus mini,front,left,1,4
+616,klaus mini,front,right,1,4
+616,klaus mini,rear,left,1,4
+616,klaus mini,rear,right,1,4
+617,klaus mini,front,left,1,4
+617,klaus mini,front,right,1,4
+617,klaus mini,rear,left,1,4
+617,klaus mini,rear,right,1,4
+618,klaus mini,front,left,1,4
+618,klaus mini,front,right,1,4
+618,klaus mini,rear,left,1,4
+618,klaus mini,rear,right,1,4
+619,klaus mini,front,left,1,4
+619,klaus mini,front,right,1,4
+619,klaus mini,rear,left,1,4
+619,klaus mini,rear,right,1,4
+620,klaus mini,front,left,1,4
+620,klaus mini,front,right,1,4
+620,klaus mini,rear,left,1,4
+620,klaus mini,rear,right,1,4
+632,mohammad auto,front,left,1,4
+632,mohammad auto,front,right,1,4
+632,mohammad auto,rear,left,1,4
+632,mohammad auto,rear,right,1,4
+633,mohammad auto,front,left,0,4
+633,mohammad auto,front,right,0,4
+633,mohammad auto,rear,left,1,4
+633,mohammad auto,rear,right,1,4
+634,mohammad auto,front,left,1,4
+634,mohammad auto,front,right,1,4
+634,mohammad auto,rear,left,1,4
+634,mohammad auto,rear,right,1,4
+635,mohammad auto,front,left,1,4
+635,mohammad auto,front,right,1,4
+635,mohammad auto,rear,left,1,4
+635,mohammad auto,rear,right,1,4
+636,mohammad auto,front,left,1,4
+636,mohammad auto,front,right,1,4
+636,mohammad auto,rear,left,1,4
+636,mohammad auto,rear,right,1,4
+637,hol mr33,front,left,1,1
+637,hol mr33,front,right,1,1
+637,hol mr33,rear,left,1,1
+637,hol mr33,rear,right,1,1
+640,a ge 58,front,left,0,2
+640,a ge 58,front,right,0,2
+640,a ge 58,rear,left,1,2
+640,a ge 58,rear,right,1,2
+642,ws c 62,front,left,0,5
+642,ws c 62,front,right,0,5
+642,ws c 62,rear,left,1,5
+642,ws c 62,rear,right,1,5
+643,ws c 62,front,left,0,5
+643,ws c 62,front,right,0,5
+643,ws c 62,rear,left,0,5
+643,ws c 62,rear,right,0,5
+644,opel astra,front,left,1,1
+644,opel astra,front,right,1,1
+644,opel astra,rear,left,1,1
+644,opel astra,rear,right,1,1
+645,opel astra,front,left,1,1
+645,opel astra,front,right,1,1
+645,opel astra,rear,left,1,1
+645,opel astra,rear,right,1,1
+646,opel astra,front,left,1,1
+646,opel astra,front,right,1,1
+646,opel astra,rear,left,1,1
+646,opel astra,rear,right,0,1
+647,opel astra,front,left,1,1
+647,opel astra,front,right,1,1
+647,opel astra,rear,left,1,1
+647,opel astra,rear,right,1,1
+648,opel astra,front,left,1,1
+648,opel astra,front,right,1,1
+648,opel astra,rear,left,1,1
+648,opel astra,rear,right,1,1
+649,opel astra,front,left,1,1
+649,opel astra,front,right,1,1
+649,opel astra,rear,left,1,1
+649,opel astra,rear,right,1,1
+650,la mx1031,front,left,0,2
+650,la mx1031,front,right,0,2
+650,la mx1031,rear,left,1,2
+650,la mx1031,rear,right,1,2
+684,pi xx 1107,front,left,1,2
+684,pi xx 1107,front,right,1,2
+684,pi xx 1107,rear,left,1,2
+684,pi xx 1107,rear,right,1,2
+685,no hm3,front,left,1,3
+685,no hm3,front,right,1,3
+685,no hm3,rear,left,1,3
+685,no hm3,rear,right,1,3
+686,no hm3,front,left,1,3
+686,no hm3,front,right,1,3
+686,no hm3,rear,left,1,3
+686,no hm3,rear,right,1,3
+687,deg i18,front,left,1,2
+687,deg i18,front,right,1,2
+687,deg i18,rear,left,1,2
+687,deg i18,rear,right,1,2
+688,deg i18,front,left,1,2
+688,deg i18,front,right,1,2
+688,deg i18,rear,left,1,2
+688,deg i18,rear,right,1,2
+689,skoda company,front,left,0,4
+689,skoda company,front,right,0,4
+689,skoda company,rear,left,0,4
+689,skoda company,rear,right,0,4
+690,skoda company,front,left,0,4
+690,skoda company,front,right,0,4
+690,skoda company,rear,left,0,4
+690,skoda company,rear,right,0,4
+691,skoda company,front,left,0,4
+691,skoda company,front,right,0,4
+691,skoda company,rear,left,1,4
+691,skoda company,rear,right,1,4
+692,skoda company,front,left,0,4
+692,skoda company,front,right,0,4
+692,skoda company,rear,left,1,4
+692,skoda company,rear,right,1,4
+695,skoda company,front,left,1,4
+695,skoda company,front,right,1,4
+695,skoda company,rear,left,0,4
+695,skoda company,rear,right,0,4
+696,skoda company,front,left,0,4
+696,skoda company,front,right,0,4
+696,skoda company,rear,left,1,4
+696,skoda company,rear,right,1,4
+697,skoda company,front,left,0,4
+697,skoda company,front,right,0,4
+697,skoda company,rear,left,1,4
+697,skoda company,rear,right,1,4
+698,skoda company,front,left,0,4
+698,skoda company,front,right,0,4
+698,skoda company,rear,left,1,4
+698,skoda company,rear,right,1,4
+699,skoda company,front,left,0,4
+699,skoda company,front,right,0,4
+699,skoda company,rear,left,1,4
+699,skoda company,rear,right,1,4
+700,skoda company,front,left,0,4
+700,skoda company,front,right,0,4
+700,skoda company,rear,left,1,4
+700,skoda company,rear,right,1,4
+701,skoda company,front,left,0,4
+701,skoda company,front,right,0,4
+701,skoda company,rear,left,1,4
+701,skoda company,rear,right,1,4
+702,skoda company,front,left,0,4
+702,skoda company,front,right,0,4
+702,skoda company,rear,left,1,4
+702,skoda company,rear,right,1,4
+703,skoda company,front,left,0,4
+703,skoda company,front,right,0,4
+703,skoda company,rear,left,1,4
+703,skoda company,rear,right,1,4
+704,skoda company,front,left,0,4
+704,skoda company,front,right,0,4
+704,skoda company,rear,left,1,4
+704,skoda company,rear,right,1,4
+705,skoda company,front,left,0,4
+705,skoda company,front,right,0,4
+705,skoda company,rear,left,1,4
+705,skoda company,rear,right,1,4
+706,skoda company,front,left,0,4
+706,skoda company,front,right,0,4
+706,skoda company,rear,left,1,4
+706,skoda company,rear,right,1,4
+707,skoda company,front,left,0,4
+707,skoda company,front,right,0,4
+707,skoda company,rear,left,1,4
+707,skoda company,rear,right,1,4
+713,pi xx 1107,front,left,1,2
+713,pi xx 1107,front,right,1,2
+713,pi xx 1107,rear,left,1,2
+713,pi xx 1107,rear,right,1,2
+714,skoda company,front,left,0,4
+714,skoda company,front,right,0,4
+714,skoda company,rear,left,1,4
+714,skoda company,rear,right,1,4
+715,skoda company,front,left,0,4
+715,skoda company,front,right,0,4
+715,skoda company,rear,left,1,4
+715,skoda company,rear,right,1,4
+716,skoda company,front,left,0,4
+716,skoda company,front,right,0,4
+716,skoda company,rear,left,1,4
+716,skoda company,rear,right,1,4
+717,skoda company,front,left,0,4
+717,skoda company,front,right,0,4
+717,skoda company,rear,left,1,4
+717,skoda company,rear,right,1,4
+718,skoda company,front,left,0,4
+718,skoda company,front,right,0,4
+718,skoda company,rear,left,1,4
+718,skoda company,rear,right,1,4
+719,skoda company,front,left,0,4
+719,skoda company,front,right,0,4
+719,skoda company,rear,left,1,4
+719,skoda company,rear,right,1,4
+720,skoda company,front,left,0,4
+720,skoda company,front,right,0,4
+720,skoda company,rear,left,1,4
+720,skoda company,rear,right,1,4
+721,skoda company,front,left,0,4
+721,skoda company,front,right,0,4
+721,skoda company,rear,left,1,4
+721,skoda company,rear,right,1,4
+722,skoda company,front,left,0,4
+722,skoda company,front,right,0,4
+722,skoda company,rear,left,1,4
+722,skoda company,rear,right,1,4
+723,skoda company,front,left,0,4
+723,skoda company,front,right,0,4
+723,skoda company,rear,left,1,4
+723,skoda company,rear,right,1,4
+724,skoda company,front,left,0,4
+724,skoda company,front,right,0,4
+724,skoda company,rear,left,1,4
+724,skoda company,rear,right,1,4
+727,skoda company,front,left,0,4
+727,skoda company,front,right,0,4
+727,skoda company,rear,left,1,4
+727,skoda company,rear,right,1,4
+728,skoda company,front,left,0,4
+728,skoda company,front,right,0,4
+728,skoda company,rear,left,1,4
+728,skoda company,rear,right,1,4
+729,skoda company,front,left,0,4
+729,skoda company,front,right,0,4
+729,skoda company,rear,left,1,4
+729,skoda company,rear,right,1,4
+730,skoda company,front,left,0,4
+730,skoda company,front,right,0,4
+730,skoda company,rear,left,1,4
+730,skoda company,rear,right,1,4
+731,skoda company,front,left,0,4
+731,skoda company,front,right,0,4
+731,skoda company,rear,left,1,4
+731,skoda company,rear,right,1,4
+732,skoda company,front,left,0,4
+732,skoda company,front,right,0,4
+732,skoda company,rear,left,1,4
+732,skoda company,rear,right,1,4
+733,skoda company,front,left,0,4
+733,skoda company,front,right,0,4
+733,skoda company,rear,left,1,4
+733,skoda company,rear,right,1,4
+734,skoda company,front,left,0,4
+734,skoda company,front,right,0,4
+734,skoda company,rear,left,1,4
+734,skoda company,rear,right,1,4
+735,skoda company,front,left,0,4
+735,skoda company,front,right,0,4
+735,skoda company,rear,left,1,4
+735,skoda company,rear,right,1,4
+736,skoda company,front,left,0,4
+736,skoda company,front,right,0,4
+736,skoda company,rear,left,0,4
+736,skoda company,rear,right,0,4
+737,skoda company,front,left,0,4
+737,skoda company,front,right,0,4
+737,skoda company,rear,left,1,4
+737,skoda company,rear,right,1,4
+739,skoda company,front,left,0,4
+739,skoda company,front,right,0,4
+739,skoda company,rear,left,1,4
+739,skoda company,rear,right,1,4
+740,wrc polo,front,left,1,5
+740,wrc polo,front,right,1,5
+740,wrc polo,rear,left,1,5
+740,wrc polo,rear,right,1,5
+741,wrc polo,front,left,1,5
+741,wrc polo,front,right,1,5
+741,wrc polo,rear,left,1,5
+741,wrc polo,rear,right,1,5
+742,wrc polo,front,left,1,5
+742,wrc polo,front,right,1,5
+742,wrc polo,rear,left,1,5
+742,wrc polo,rear,right,1,5
+743,wrc polo,front,left,1,5
+743,wrc polo,front,right,1,5
+743,wrc polo,rear,left,1,5
+743,wrc polo,rear,right,1,5
+744,wrc polo,front,left,1,5
+744,wrc polo,front,right,1,5
+744,wrc polo,rear,left,1,5
+744,wrc polo,rear,right,1,5
+745,wrc polo,front,left,1,5
+745,wrc polo,front,right,1,5
+745,wrc polo,rear,left,1,5
+745,wrc polo,rear,right,1,5
+746,wrc polo,front,left,1,5
+746,wrc polo,front,right,1,5
+746,wrc polo,rear,left,1,5
+746,wrc polo,rear,right,1,5
+747,wrc polo,front,left,1,5
+747,wrc polo,front,right,1,5
+747,wrc polo,rear,left,1,5
+747,wrc polo,rear,right,1,5
+748,wrc polo,front,left,1,5
+748,wrc polo,front,right,1,5
+748,wrc polo,rear,left,1,5
+748,wrc polo,rear,right,1,5
+749,wrc polo,front,left,1,5
+749,wrc polo,front,right,1,5
+749,wrc polo,rear,left,1,5
+749,wrc polo,rear,right,0,5
+750,wrc polo,front,left,1,5
+750,wrc polo,front,right,1,5
+750,wrc polo,rear,left,1,5
+750,wrc polo,rear,right,1,5
+751,wrc polo,front,left,1,5
+751,wrc polo,front,right,1,5
+751,wrc polo,rear,left,1,5
+751,wrc polo,rear,right,1,5
+752,bmw 530d doris,front,left,1,3
+752,bmw 530d doris,front,right,1,3
+752,bmw 530d doris,rear,left,1,3
+752,bmw 530d doris,rear,right,1,3
+753,bmw 530d doris,front,left,1,3
+753,bmw 530d doris,front,right,1,3
+753,bmw 530d doris,rear,left,1,3
+753,bmw 530d doris,rear,right,1,3
+754,bmw 530d doris,front,left,1,3
+754,bmw 530d doris,front,right,1,3
+754,bmw 530d doris,rear,left,1,3
+754,bmw 530d doris,rear,right,1,3
+755,bmw 530d doris,front,left,1,3
+755,bmw 530d doris,front,right,1,3
+755,bmw 530d doris,rear,left,1,3
+755,bmw 530d doris,rear,right,1,3
+756,bmw 530d doris,front,left,0,3
+756,bmw 530d doris,front,right,0,3
+756,bmw 530d doris,rear,left,1,3
+756,bmw 530d doris,rear,right,1,3
+757,bmw 530d doris,front,left,0,3
+757,bmw 530d doris,front,right,0,3
+757,bmw 530d doris,rear,left,0,3
+757,bmw 530d doris,rear,right,0,3
+758,m e 53,front,left,0,1
+758,m e 53,front,right,0,1
+758,m e 53,rear,left,1,1
+758,m e 53,rear,right,1,1
+759,m e 53,front,left,1,1
+759,m e 53,front,right,0,1
+759,m e 53,rear,left,0,1
+759,m e 53,rear,right,1,1
+760,m e 53,front,left,0,1
+760,m e 53,front,right,0,1
+760,m e 53,rear,left,1,1
+760,m e 53,rear,right,1,1
+761,unnamed h,front,left,1,1
+761,unnamed h,front,right,1,1
+761,unnamed h,rear,left,1,1
+761,unnamed h,rear,right,1,1
+763,bergab,front,left,0,1
+763,bergab,front,right,0,1
+763,bergab,rear,left,0,1
+763,bergab,rear,right,0,1
+764,bergab,front,left,0,1
+764,bergab,front,right,0,1
+764,bergab,rear,left,0,1
+764,bergab,rear,right,0,1
+765,bergab,front,left,0,1
+765,bergab,front,right,0,1
+765,bergab,rear,left,0,1
+765,bergab,rear,right,0,1
+766,bergab,front,left,0,1
+766,bergab,front,right,0,1
+766,bergab,rear,left,0,1
+766,bergab,rear,right,0,1
+767,bergab,front,left,0,1
+767,bergab,front,right,0,1
+767,bergab,rear,left,0,1
+767,bergab,rear,right,0,1
+768,bergab,front,left,0,1
+768,bergab,front,right,0,1
+768,bergab,rear,left,0,1
+768,bergab,rear,right,0,1
+769,bergab,front,left,0,1
+769,bergab,front,right,0,1
+769,bergab,rear,left,0,1
+769,bergab,rear,right,0,1
+770,bergab,front,left,0,1
+770,bergab,front,right,0,1
+770,bergab,rear,left,0,1
+770,bergab,rear,right,0,1
+771,bergab,front,left,0,1
+771,bergab,front,right,0,1
+771,bergab,rear,left,0,1
+771,bergab,rear,right,0,1
+772,bergab,front,left,0,1
+772,bergab,front,right,0,1
+772,bergab,rear,left,0,1
+772,bergab,rear,right,0,1
+773,bergab,front,left,0,1
+773,bergab,front,right,0,1
+773,bergab,rear,left,0,1
+773,bergab,rear,right,0,1
+774,bergab,front,left,0,1
+774,bergab,front,right,0,1
+774,bergab,rear,left,0,1
+774,bergab,rear,right,0,1
+775,bergab,front,left,0,1
+775,bergab,front,right,0,1
+775,bergab,rear,left,0,1
+775,bergab,rear,right,0,1
+776,bergab,front,left,0,1
+776,bergab,front,right,0,1
+776,bergab,rear,left,0,1
+776,bergab,rear,right,0,1
+777,bergab,front,left,0,1
+777,bergab,front,right,0,1
+777,bergab,rear,left,0,1
+777,bergab,rear,right,0,1
+779,bergab,front,left,0,1
+779,bergab,front,right,0,1
+779,bergab,rear,left,0,1
+779,bergab,rear,right,0,1
+781,bergab,front,left,0,1
+781,bergab,front,right,0,1
+781,bergab,rear,left,0,1
+781,bergab,rear,right,0,1
+782,bergab,front,left,0,1
+782,bergab,front,right,0,1
+782,bergab,rear,left,0,1
+782,bergab,rear,right,0,1
+783,bergab,front,left,0,1
+783,bergab,front,right,0,1
+783,bergab,rear,left,0,1
+783,bergab,rear,right,0,1
+784,bergab,front,left,0,1
+784,bergab,front,right,0,1
+784,bergab,rear,left,0,1
+784,bergab,rear,right,0,1
+785,bergab,front,left,0,1
+785,bergab,front,right,0,1
+785,bergab,rear,left,0,1
+785,bergab,rear,right,0,1
+786,bergab,front,left,0,1
+786,bergab,front,right,0,1
+786,bergab,rear,left,0,1
+786,bergab,rear,right,0,1
+787,bergab,front,left,0,1
+787,bergab,front,right,0,1
+787,bergab,rear,left,0,1
+787,bergab,rear,right,0,1
+788,bergab,front,left,0,1
+788,bergab,front,right,0,1
+788,bergab,rear,left,0,1
+788,bergab,rear,right,0,1
+789,bergab,front,left,0,1
+789,bergab,front,right,0,1
+789,bergab,rear,left,0,1
+789,bergab,rear,right,0,1
+790,bergab,front,left,0,1
+790,bergab,front,right,0,1
+790,bergab,rear,left,0,1
+790,bergab,rear,right,0,1
+791,bergab,front,left,0,1
+791,bergab,front,right,0,1
+791,bergab,rear,left,0,1
+791,bergab,rear,right,0,1
+792,bergab,front,left,0,1
+792,bergab,front,right,0,1
+792,bergab,rear,left,0,1
+792,bergab,rear,right,0,1
+793,bergab,front,left,0,1
+793,bergab,front,right,0,1
+793,bergab,rear,left,0,1
+793,bergab,rear,right,0,1
+794,bergab,front,left,0,1
+794,bergab,front,right,0,1
+794,bergab,rear,left,0,1
+794,bergab,rear,right,0,1
+795,bergab,front,left,0,1
+795,bergab,front,right,0,1
+795,bergab,rear,left,0,1
+795,bergab,rear,right,0,1
+796,bergab,front,left,0,1
+796,bergab,front,right,0,1
+796,bergab,rear,left,0,1
+796,bergab,rear,right,0,1
+797,bergab,front,left,0,1
+797,bergab,front,right,0,1
+797,bergab,rear,left,0,1
+797,bergab,rear,right,0,1
+798,bergab,front,left,0,1
+798,bergab,front,right,0,1
+798,bergab,rear,left,0,1
+798,bergab,rear,right,0,1
+799,bergab,front,left,0,1
+799,bergab,front,right,0,1
+799,bergab,rear,left,0,1
+799,bergab,rear,right,0,1
+800,bergab,front,left,0,1
+800,bergab,front,right,0,1
+800,bergab,rear,left,0,1
+800,bergab,rear,right,0,1
+801,bergab,front,left,0,1
+801,bergab,front,right,0,1
+801,bergab,rear,left,0,1
+801,bergab,rear,right,0,1
+802,bergab,front,left,0,1
+802,bergab,front,right,0,1
+802,bergab,rear,left,0,1
+802,bergab,rear,right,0,1
+803,bergab,front,left,0,1
+803,bergab,front,right,0,1
+803,bergab,rear,left,0,1
+803,bergab,rear,right,0,1
+804,bergab,front,left,0,1
+804,bergab,front,right,0,1
+804,bergab,rear,left,0,1
+804,bergab,rear,right,0,1
+805,bergab,front,left,0,1
+805,bergab,front,right,0,1
+805,bergab,rear,left,0,1
+805,bergab,rear,right,0,1
+806,bergab,front,left,0,1
+806,bergab,front,right,0,1
+806,bergab,rear,left,0,1
+806,bergab,rear,right,0,1
+807,bergab,front,left,0,1
+807,bergab,front,right,0,1
+807,bergab,rear,left,0,1
+807,bergab,rear,right,0,1
+808,d z18,front,left,1,3
+808,d z18,front,right,1,3
+808,d z18,rear,left,1,3
+808,d z18,rear,right,1,3
+809,mu la328,front,left,1,5
+809,mu la328,front,right,1,5
+809,mu la328,rear,left,1,5
+809,mu la328,rear,right,1,5
+812,ao 0667,front,left,1,1
+812,ao 0667,front,right,1,1
+812,ao 0667,rear,left,1,1
+812,ao 0667,rear,right,1,1
+813,unnamed i,front,left,0,5
+813,unnamed i,front,right,0,5
+813,unnamed i,rear,left,1,5
+813,unnamed i,rear,right,1,5
+814,sta xf82,front,left,1,1
+814,sta xf82,front,right,1,1
+814,sta xf82,rear,left,1,1
+814,sta xf82,rear,right,1,1
+815,sta xf82,front,left,1,1
+815,sta xf82,front,right,1,1
+815,sta xf82,rear,left,1,1
+815,sta xf82,rear,right,1,1
+816,la cre,front,left,0,5
+816,la cre,front,right,0,5
+816,la cre,rear,left,0,5
+816,la cre,rear,right,0,5
+817,ed gs 66,front,left,0,2
+817,ed gs 66,front,right,0,2
+817,ed gs 66,rear,left,0,2
+817,ed gs 66,rear,right,0,2
+818,la bw 644,front,left,0,5
+818,la bw 644,front,right,0,5
+818,la bw 644,rear,left,0,5
+818,la bw 644,rear,right,0,5
+819,vib as 50,front,left,0,1
+819,vib as 50,front,right,0,1
+819,vib as 50,rear,left,0,1
+819,vib as 50,rear,right,0,1
+820,la bw 647,front,left,0,1
+820,la bw 647,front,right,0,1
+820,la bw 647,rear,left,0,1
+820,la bw 647,rear,right,0,1
+821,la bw 647,front,left,1,1
+821,la bw 647,front,right,1,1
+821,la bw 647,rear,left,0,1
+821,la bw 647,rear,right,0,1
+822,la bw 647,front,left,1,1
+822,la bw 647,front,right,1,1
+822,la bw 647,rear,left,1,1
+822,la bw 647,rear,right,1,1
+823,la bw 647,front,left,1,1
+823,la bw 647,front,right,0,1
+823,la bw 647,rear,left,1,1
+823,la bw 647,rear,right,1,1
+824,vib md18,front,left,0,5
+824,vib md18,front,right,0,5
+824,vib md18,rear,left,0,5
+824,vib md18,rear,right,0,5
+825,andy brt,front,left,1,5
+825,andy brt,front,right,1,5
+825,andy brt,rear,left,1,5
+825,andy brt,rear,right,1,5
+859,bhautik mini,front,left,0,3
+859,bhautik mini,front,right,0,3
+859,bhautik mini,rear,left,0,3
+859,bhautik mini,rear,right,0,3
+860,bhautik mini,front,left,0,3
+860,bhautik mini,front,right,0,3
+860,bhautik mini,rear,left,0,3
+860,bhautik mini,rear,right,0,3
+861,bhautik mini,front,left,0,3
+861,bhautik mini,front,right,0,3
+861,bhautik mini,rear,left,0,3
+861,bhautik mini,rear,right,0,3
+862,bhautik mini,front,left,0,3
+862,bhautik mini,front,right,0,3
+862,bhautik mini,rear,left,0,3
+862,bhautik mini,rear,right,0,3
+863,bhautik mini,front,left,1,3
+863,bhautik mini,front,right,1,3
+863,bhautik mini,rear,left,0,3
+863,bhautik mini,rear,right,0,3
+864,bhautik mini,front,left,1,3
+864,bhautik mini,front,right,1,3
+864,bhautik mini,rear,left,0,3
+864,bhautik mini,rear,right,0,3
+865,bhautik mini,front,left,1,3
+865,bhautik mini,front,right,1,3
+865,bhautik mini,rear,left,0,3
+865,bhautik mini,rear,right,0,3
+866,bhautik mini,front,left,1,3
+866,bhautik mini,front,right,1,3
+866,bhautik mini,rear,left,1,3
+866,bhautik mini,rear,right,1,3
+867,bhautik mini,front,left,1,3
+867,bhautik mini,front,right,1,3
+867,bhautik mini,rear,left,1,3
+867,bhautik mini,rear,right,1,3
+868,ke am 150,front,left,0,5
+868,ke am 150,front,right,0,5
+868,ke am 150,rear,left,0,5
+868,ke am 150,rear,right,0,5
+870,cham m 8887,front,left,1,2
+870,cham m 8887,front,right,0,2
+870,cham m 8887,rear,left,0,2
+870,cham m 8887,rear,right,1,2
+871,s de 2957e,front,left,1,5
+871,s de 2957e,front,right,0,5
+871,s de 2957e,rear,left,1,5
+871,s de 2957e,rear,right,0,5
+872,bmw 7,front,left,0,5
+872,bmw 7,front,right,0,5
+872,bmw 7,rear,left,0,5
+872,bmw 7,rear,right,0,5
+873,bmw 7,front,left,0,5
+873,bmw 7,front,right,0,5
+873,bmw 7,rear,left,0,5
+873,bmw 7,rear,right,0,5
+874,bmw 7,front,left,0,5
+874,bmw 7,front,right,0,5
+874,bmw 7,rear,left,0,5
+874,bmw 7,rear,right,0,5
+875,bmw x2,front,left,0,2
+875,bmw x2,front,right,0,2
+875,bmw x2,rear,left,1,2
+875,bmw x2,rear,right,1,2
+876,bmw x2,front,left,1,2
+876,bmw x2,front,right,1,2
+876,bmw x2,rear,left,1,2
+876,bmw x2,rear,right,1,2
+877,bmw x2,front,left,0,2
+877,bmw x2,front,right,0,2
+877,bmw x2,rear,left,1,2
+877,bmw x2,rear,right,1,2
+878,bmw x2,front,left,1,2
+878,bmw x2,front,right,0,2
+878,bmw x2,rear,left,1,2
+878,bmw x2,rear,right,0,2
+879,bmw x2,front,left,0,2
+879,bmw x2,front,right,0,2
+879,bmw x2,rear,left,1,2
+879,bmw x2,rear,right,1,2
+881,bmw x3,front,left,0,5
+881,bmw x3,front,right,0,5
+881,bmw x3,rear,left,1,5
+881,bmw x3,rear,right,1,5
+882,bmw x3,front,left,0,5
+882,bmw x3,front,right,0,5
+882,bmw x3,rear,left,1,5
+882,bmw x3,rear,right,1,5
+883,ro cm 2721,front,left,0,3
+883,ro cm 2721,front,right,0,3
+883,ro cm 2721,rear,left,0,3
+883,ro cm 2721,rear,right,0,3
+884,ro cm 2721,front,left,1,3
+884,ro cm 2721,front,right,1,3
+884,ro cm 2721,rear,left,0,3
+884,ro cm 2721,rear,right,0,3
+885,ro cm 2721,front,left,1,3
+885,ro cm 2721,front,right,1,3
+885,ro cm 2721,rear,left,0,3
+885,ro cm 2721,rear,right,0,3
+886,ro cm 2721,front,left,1,3
+886,ro cm 2721,front,right,1,3
+886,ro cm 2721,rear,left,0,3
+886,ro cm 2721,rear,right,1,3
+887,sta s392,front,left,1,3
+887,sta s392,front,right,1,3
+887,sta s392,rear,left,1,3
+887,sta s392,rear,right,1,3
+888,sta s392,front,left,1,3
+888,sta s392,front,right,1,3
+888,sta s392,rear,left,1,3
+888,sta s392,rear,right,1,3
+889,sta s392,front,left,0,3
+889,sta s392,front,right,0,3
+889,sta s392,rear,left,0,3
+889,sta s392,rear,right,0,3
+890,rass,front,left,1,4
+890,rass,front,right,1,4
+890,rass,rear,left,1,4
+890,rass,rear,right,1,4
+891,rass,front,left,1,4
+891,rass,front,right,1,4
+891,rass,rear,left,1,4
+891,rass,rear,right,1,4
+893,cha m1351,front,left,1,3
+893,cha m1351,front,right,1,3
+893,cha m1351,rear,left,1,3
+893,cha m1351,rear,right,1,3
+894,ao su 61,front,left,0,5
+894,ao su 61,front,right,0,5
+894,ao su 61,rear,left,1,5
+894,ao su 61,rear,right,1,5
+895,ao su 61,front,left,1,5
+895,ao su 61,front,right,0,5
+895,ao su 61,rear,left,1,5
+895,ao su 61,rear,right,1,5
+898,unnamed e,front,left,0,5
+898,unnamed e,front,right,0,5
+898,unnamed e,rear,left,1,5
+898,unnamed e,rear,right,1,5
+899,unnamed e,front,left,0,5
+899,unnamed e,front,right,0,5
+899,unnamed e,rear,left,1,5
+899,unnamed e,rear,right,1,5
+900,unnamed e,front,left,0,5
+900,unnamed e,front,right,0,5
+900,unnamed e,rear,left,1,5
+900,unnamed e,rear,right,1,5
+901,unnamed e,front,left,0,5
+901,unnamed e,front,right,0,5
+901,unnamed e,rear,left,0,5
+901,unnamed e,rear,right,0,5
+902,unnamed e,front,left,1,5
+902,unnamed e,front,right,1,5
+902,unnamed e,rear,left,1,5
+902,unnamed e,rear,right,1,5
+903,unnamed e,front,left,1,5
+903,unnamed e,front,right,1,5
+903,unnamed e,rear,left,1,5
+903,unnamed e,rear,right,1,5
+904,unnamed e,front,left,1,5
+904,unnamed e,front,right,1,5
+904,unnamed e,rear,left,1,5
+904,unnamed e,rear,right,1,5
+905,unnamed e,front,left,1,5
+905,unnamed e,front,right,1,5
+905,unnamed e,rear,left,1,5
+905,unnamed e,rear,right,1,5

@@ -1,0 +1,5 @@
+split,label_name,signals,p1_found_rate,p1_ratio_median
+train,defective,1047,77.7,22.34
+train,good,925,99.8,41.6
+test,defective,265,81.5,22.35
+test,good,227,100.0,39.84

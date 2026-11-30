@@ -1,0 +1,67 @@
+{
+  "model": "logistic_regression",
+  "space": "pca",
+  "title": "logistic regression | PCA",
+  "features": [
+    "p1_exists",
+    "p1_ratio",
+    "cost_good",
+    "path_good",
+    "cost_bad",
+    "path_bad",
+    "MSE_good",
+    "MAE_good",
+    "MSE_bad",
+    "MAE_bad"
+  ],
+  "threshold": 0.5,
+  "seed": 42,
+  "best_params": {
+    "C": 0.01,
+    "l1_ratio": 0.0,
+    "solver": "lbfgs"
+  },
+  "train_data": "0_data/6_PCA_dataset/1_features/2_features_train.csv",
+  "test_data": "0_data/6_PCA_dataset/1_features/3_features_test.csv",
+  "train_signals": 1972,
+  "test_signals": 492,
+  "cv": {
+    "accuracy": {
+      "mean": 0.8339182824531226,
+      "std": 0.07621473001414647
+    },
+    "precision": {
+      "mean": 0.8383328832632237,
+      "std": 0.12323560164601771
+    },
+    "recall": {
+      "mean": 0.8387084135003129,
+      "std": 0.058276519161022125
+    },
+    "f1": {
+      "mean": 0.8306552613706494,
+      "std": 0.061184293032065164
+    },
+    "roc_auc": {
+      "mean": 0.9349965996556726,
+      "std": 0.04173951980615305
+    },
+    "average_precision": {
+      "mean": 0.9324394020513921,
+      "std": 0.032517244960806574
+    }
+  },
+  "test": {
+    "accuracy": 0.8617886178861789,
+    "precision": 0.8878048780487805,
+    "recall": 0.801762114537445,
+    "specificity": 0.9132075471698113,
+    "f1": 0.8425925925925926,
+    "roc_auc": 0.9331560136314521,
+    "average_precision": 0.9054306294992522,
+    "true_negative": 242.0,
+    "false_positive": 23.0,
+    "false_negative": 45.0,
+    "true_positive": 182.0
+  }
+}

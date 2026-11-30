@@ -1,0 +1,11 @@
+feature,importance
+p1_ratio,0.39136824
+MSE_bad,0.14735165
+cost_good,0.10722638
+MAE_good,0.103525355
+path_good,0.068953164
+MAE_bad,0.06192911
+path_bad,0.04179857
+cost_bad,0.040507544
+MSE_good,0.03734004
+p1_exists,0.0

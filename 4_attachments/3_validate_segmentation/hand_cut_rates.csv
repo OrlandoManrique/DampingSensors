@@ -1,0 +1,7 @@
+,,signals,hand_cuts,rate
+wheel,front/left,616,88,14.29
+wheel,front/right,616,78,12.66
+wheel,rear/left,616,7,1.14
+wheel,rear/right,616,4,0.65
+class,defective,1312,154,11.74
+class,good,1152,23,2.0

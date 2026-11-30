@@ -1,0 +1,70 @@
+{
+  "model": "random_forest",
+  "space": "pca",
+  "title": "random forest | PCA",
+  "features": [
+    "p1_exists",
+    "p1_ratio",
+    "cost_good",
+    "path_good",
+    "cost_bad",
+    "path_bad",
+    "MSE_good",
+    "MAE_good",
+    "MSE_bad",
+    "MAE_bad"
+  ],
+  "threshold": 0.5,
+  "seed": 42,
+  "best_params": {
+    "bootstrap": true,
+    "max_depth": 5,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "n_estimators": 300
+  },
+  "train_data": "0_data/6_PCA_dataset/1_features/2_features_train.csv",
+  "test_data": "0_data/6_PCA_dataset/1_features/3_features_test.csv",
+  "train_signals": 1972,
+  "test_signals": 492,
+  "cv": {
+    "accuracy": {
+      "mean": 0.8182664853809968,
+      "std": 0.08664596616471773
+    },
+    "precision": {
+      "mean": 0.8230075016496471,
+      "std": 0.135888485915508
+    },
+    "recall": {
+      "mean": 0.8327848608887336,
+      "std": 0.08200023283619881
+    },
+    "f1": {
+      "mean": 0.8164690177466655,
+      "std": 0.06957891370888988
+    },
+    "roc_auc": {
+      "mean": 0.9317715545721882,
+      "std": 0.03779665712331862
+    },
+    "average_precision": {
+      "mean": 0.921837217590015,
+      "std": 0.030673171311377204
+    }
+  },
+  "test": {
+    "accuracy": 0.8556910569105691,
+    "precision": 0.8786407766990292,
+    "recall": 0.7973568281938326,
+    "specificity": 0.9056603773584906,
+    "f1": 0.836027713625866,
+    "roc_auc": 0.9391073061258416,
+    "average_precision": 0.9290258725932251,
+    "true_negative": 240.0,
+    "false_positive": 25.0,
+    "false_negative": 46.0,
+    "true_positive": 181.0
+  }
+}

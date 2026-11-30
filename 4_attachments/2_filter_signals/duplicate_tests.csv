@@ -1,0 +1,116 @@
+test_id,labels_fl_fr_rl_rr,name,group
+15,0000,KOZ-J111_raw.txt,0
+16,0000,KOZ-J111_raw.txt,0
+19,0000,KOZ-J111_raw.txt,0
+21,1111,MN-JR150,1
+22,1111,MN-JR150_raw reanalzs#.txt,1
+125,1111,MN-JR150_raw.txt,1
+136,1111,MN-JR150_raw.txt_raw.txt,1
+138,1111,MN-JR150_raw.txt_raw.txt_raw1.txt,1
+139,1111,MN-JR150_raw.txt_raw.txt_raw2.txt,1
+141,1111,MN-JR150_raw.txt_raw.txt_raw4 changed.txt,1
+142,1111,MN-JR150_raw.txt_raw.txt_raw4 CHANED MEHR.txt,1
+23,1111,MN-JR110,2
+27,1111,MN-JR110_raw.txt,2
+37,1111,MN-JR110_raw.txt_raw.txt,2
+126,1111,MN-JR110_raw.txt,2
+31,1111,LA-ZY251,3
+127,1111,LA-ZY251_raw 2.txt,3
+32,1111,LA-ZY251,4
+128,1111,LA-ZY251_raw 3.txt,4
+33,1111,LA-ZY251,5
+129,1111,LA-ZY251_raw 4.txt,5
+34,1111,LA-ZY251,6
+132,1111,LA-ZY251_raw 5.txt,6
+35,0011,LA-ZY251,7
+131,0011,LA-ZY251_raw 6.txt,7
+36,1111,LA-ZY251,8
+130,1111,LA-ZY251_raw 7.txt,8
+38,1111,MÜED84H_raw,9
+124,1111,MÜED84H_raw_raw 4.txt,9
+39,1111,MÜED84H_raw,10
+123,1111,MÜED84H_raw_raw sensor waren locker.txt,10
+40,1111,MÜED84H_raw,11
+122,1111,MÜED84H_raw_raw 3.txt,11
+41,1111,MÜED84H_raw,12
+121,1111,MÜED84H_raw_raw 2.txt,12
+42,1111,MÜED84H_raw,13
+120,1111,"MÜED84H_raw_raw Vergleichsmessung Honda CRX ED9 20,06,2024.txt",13
+165,1111,MÜED84H_raw_raw.txt,13
+43,1111,DAHGP201_raw,14
+77,1111,DAHGP201_raw_raw.txt_raw.txt,14
+119,1111,DAHGP201_raw_raw 4.txt,14
+44,1111,DAHGP201_raw,15
+118,1111,DAHGP201_raw_raw 3.txt,15
+45,1111,DAHGP201_raw,16
+117,1111,DAHGP201_raw_raw without explanation.txt,16
+78,0000,KÖZ-J111,17
+100,0000,KÖZ-J111_raw (1).txt,17
+80,0000,KÖZ-J111,18
+105,0000,KÖZ-J111_raw 3.txt,18
+81,0000,KÖZ-J111,19
+108,0000,KÖZ-J111_raw 4.txt,19
+82,0000,KÖZ-J111,20
+107,0000,KÖZ-J111_raw 5.txt,20
+83,0000,KÖZ-J111,21
+106,0000,KÖZ-J111_raw 6.txt,21
+84,0000,KÖZ-J111,22
+104,0000,KÖZ-J111_raw 7.txt,22
+85,0000,KÖZ-J111,23
+103,0000,KÖZ-J111_raw 8.txt,23
+86,0000,KÖZ-J111,24
+101,0000,KÖZ-J111_raw 9.txt,24
+87,0000,KÖZ-J111,25
+102,0000,KÖZ-J111_raw 10.txt,25
+206,0000,subaru impreya test11.txt,26
+231,0000,subaru impreya test11.txt,26
+277,1111,DAH LE 34,27
+279,1111,DAHLE34_raw.txt,27
+348,0000,test2ducatov3va,28
+387,0000,test2ducatov3va_raw.txt,28
+349,0000,test3ducatov3va3.4ha2.5,29
+388,0000,test3ducatov3va3.4ha2.5_raw.txt,29
+350,0000,test4ducqtov3va2.5ha1.3,30
+389,1100,test4ducqtov3va2.5ha1.3_raw.txt,30
+351,0000,test5ducatov3va2.4ha2.1,31
+390,1100,test5ducatov3va2.4ha2.1_raw.txt,31
+352,0000,test6ducatov3va2.5ha2.2,32
+391,0000,test6ducatov3va2.5ha2.2_raw.txt,32
+353,0000,test7ducatov3va1.3ha2.5,33
+392,0000,test7ducatov3va1.3ha2.5_raw.txt,33
+354,0000,test8ducatov3-0-12-va3.8ha3.5,34
+393,0000,test8ducatov3-0-12-va3.8ha3.5_raw.txt,34
+355,0000,test9ducatov3va2.4ha1.9,35
+394,0000,test9ducatov3va2.4ha1.9_raw.txt,35
+356,1100,test10ducatov3-0-12-va2.9ha3,36
+395,1100,test10ducatov3-0-12-va2.9ha3_raw.txt,36
+357,0000,test10ducatov2-0-12-va1.9ha2.6,37
+396,0000,test10ducatov2-0-12-va1.9ha2.6_raw.txt,37
+358,0000,test12ducatov3va3.7ha2.7,38
+397,0000,test12ducatov3va3.7ha2.7_raw.txt,38
+359,1000,test13ducatov3va3ha2.1,39
+398,0000,test13ducatov3va3ha2.1_raw.txt,39
+360,1000,test14ducqtov3va3.4ha3.1,40
+399,0000,test14ducqtov3va3.4ha3.1_raw.txt,40
+361,0000,test15ducatov3va3ha2.4,41
+400,0000,test15ducatov3va3ha2.4_raw.txt,41
+368,0000,test1mersedesbus317-v3-0-12-va taghriban 5,42
+401,0000,test1mersedesbus317-v3-0-12-vataghriban5_raw.txt,42
+369,0000,test1mersedesbus317-v3-0-12-va taghriban 4,43
+402,0000,test1mersedesbus317-v3-0-12-vataghriban4_raw.txt,43
+370,0000,test3mersedesbus317-v3-0-12-va taghriban 3,44
+403,0000,test3mersedesbus317-v3-0-12-vataghriban3_raw.txt,44
+373,0000,test5mersedesbus317-v3-0-12-va taghriban 5,45
+405,0000,test5mersedesbus317-v3-0-12-vataghriban5_raw.txt,45
+374,0000,test6mersedesbus317-v3-0-12-va taghriban 6,46
+406,0000,test6mersedesbus317-v3-0-12-vataghriban6_raw.txt,46
+375,0000,test7mersedesbus317-v3-0-12-va taghriban 3,47
+407,0000,test7mersedesbus317-v3-0-12-vataghriban3_raw.txt,47
+377,0000,test9mersedesbus317-v3-0-12-va taghriban 2,48
+408,0000,test9mersedesbus317-v3-0-12-vataghriban2_raw.txt,48
+378,0000,test10mersedesbus317-v3-0-12-va taghriban 2,49
+409,0000,test10mersedesbus317-v3-0-12-vataghriban2_raw.txt,49
+379,0000,test11mersedesbus317-v3-0-12-va taghriban 3,50
+410,0000,test11mersedesbus317-v3-0-12-vataghriban3_raw.txt,50
+380,0000,test12mersedesbus317-v3-0-12-va taghriban 2,51
+411,0000,test12mersedesbus317-v3-0-12-vataghriban2_raw.txt,51

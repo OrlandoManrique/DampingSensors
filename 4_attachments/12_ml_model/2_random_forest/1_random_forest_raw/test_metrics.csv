@@ -1,0 +1,12 @@
+,test
+accuracy,0.8638211382113821
+precision,0.8960396039603961
+recall,0.7973568281938326
+specificity,0.9207547169811321
+f1,0.8438228438228438
+roc_auc,0.9479594381181946
+average_precision,0.9330886006588001
+true_negative,244.0
+false_positive,21.0
+false_negative,46.0
+true_positive,181.0

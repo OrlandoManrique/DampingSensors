@@ -1,0 +1,493 @@
+test_id,vehicle,position,side,label,published_pass,pass_share
+14,bmw chef,front,left,0,0,0.0
+14,bmw chef,front,right,0,0,0.0
+14,bmw chef,rear,left,0,0,0.283
+14,bmw chef,rear,right,0,0,0.0135
+21,mn jr150,front,left,1,1,1.0
+21,mn jr150,front,right,1,1,0.8925
+21,mn jr150,rear,left,1,1,1.0
+21,mn jr150,rear,right,1,1,1.0
+22,mn jr150,front,left,1,1,1.0
+22,mn jr150,front,right,1,1,0.8925
+22,mn jr150,rear,left,1,1,1.0
+22,mn jr150,rear,right,1,1,1.0
+125,mn jr150,front,left,1,1,1.0
+125,mn jr150,front,right,1,1,0.8925
+125,mn jr150,rear,left,1,1,1.0
+125,mn jr150,rear,right,1,1,1.0
+136,mn jr150,front,left,1,1,1.0
+136,mn jr150,front,right,1,1,0.8925
+136,mn jr150,rear,left,1,1,1.0
+136,mn jr150,rear,right,1,1,1.0
+138,mn jr150,front,left,1,1,1.0
+138,mn jr150,front,right,1,1,0.8925
+138,mn jr150,rear,left,1,1,1.0
+138,mn jr150,rear,right,1,1,1.0
+139,mn jr150,front,left,1,1,1.0
+139,mn jr150,front,right,1,1,0.8925
+139,mn jr150,rear,left,1,1,1.0
+139,mn jr150,rear,right,1,1,1.0
+140,mn jr150,front,left,1,0,0.2445
+140,mn jr150,front,right,1,0,0.0
+140,mn jr150,rear,left,1,1,1.0
+140,mn jr150,rear,right,1,1,0.987
+141,mn jr150,front,left,1,1,1.0
+141,mn jr150,front,right,1,1,0.8925
+141,mn jr150,rear,left,1,1,1.0
+141,mn jr150,rear,right,1,1,1.0
+142,mn jr150,front,left,1,1,1.0
+142,mn jr150,front,right,1,1,0.8925
+142,mn jr150,rear,left,1,1,1.0
+142,mn jr150,rear,right,1,1,1.0
+162,pa up 9,front,left,1,0,0.179
+162,pa up 9,front,right,1,0,0.0755
+162,pa up 9,rear,left,0,1,0.584
+162,pa up 9,rear,right,0,1,0.6405
+163,pa up 9,front,left,0,1,0.9485
+163,pa up 9,front,right,0,1,0.8245
+163,pa up 9,rear,left,0,0,0.031
+163,pa up 9,rear,right,0,1,0.6295
+164,pa up 9,front,left,1,1,0.999
+164,pa up 9,front,right,1,1,1.0
+164,pa up 9,rear,left,0,0,0.3145
+164,pa up 9,rear,right,0,1,0.5835
+166,pa up 9,front,left,1,1,0.9875
+166,pa up 9,front,right,1,1,0.949
+166,pa up 9,rear,left,0,0,0.0
+166,pa up 9,rear,right,0,0,0.1765
+167,pa up 9,front,left,1,1,1.0
+167,pa up 9,front,right,1,1,1.0
+167,pa up 9,rear,left,0,0,0.0195
+167,pa up 9,rear,right,0,0,0.0
+168,pa up 9,front,left,1,1,0.9985
+168,pa up 9,front,right,1,1,0.9985
+168,pa up 9,rear,left,0,0,0.455
+168,pa up 9,rear,right,0,0,0.0015
+178,m fi 550,front,left,0,0,0.0
+178,m fi 550,front,right,0,0,0.001
+178,m fi 550,rear,left,0,1,0.892
+178,m fi 550,rear,right,0,0,0.1635
+179,m fi 550,front,left,0,0,0.0105
+179,m fi 550,front,right,0,1,0.6055
+179,m fi 550,rear,left,1,1,1.0
+179,m fi 550,rear,right,1,1,1.0
+180,pa up 9,front,left,1,1,0.999
+180,pa up 9,front,right,1,1,1.0
+180,pa up 9,rear,left,0,0,0.0
+180,pa up 9,rear,right,0,0,0.0
+181,pa up 9,front,left,1,1,1.0
+181,pa up 9,front,right,1,1,1.0
+181,pa up 9,rear,left,0,0,0.0
+181,pa up 9,rear,right,0,0,0.0
+182,pa up 9,front,left,1,1,0.999
+182,pa up 9,front,right,1,1,1.0
+182,pa up 9,rear,left,0,0,0.0
+182,pa up 9,rear,right,0,0,0.0
+194,audi rs3 bilstein,front,left,0,0,0.011
+194,audi rs3 bilstein,front,right,0,0,0.135
+194,audi rs3 bilstein,rear,left,1,1,0.9985
+194,audi rs3 bilstein,rear,right,1,1,0.9465
+195,audi rs3 bilstein,front,left,0,0,0.0085
+195,audi rs3 bilstein,front,right,0,0,0.0505
+195,audi rs3 bilstein,rear,left,1,1,0.9985
+195,audi rs3 bilstein,rear,right,1,1,1.0
+256,ebe jc 10e,front,left,1,1,1.0
+256,ebe jc 10e,front,right,1,1,1.0
+256,ebe jc 10e,rear,left,1,1,1.0
+256,ebe jc 10e,rear,right,1,1,1.0
+257,ebe jc 10e,front,left,1,1,1.0
+257,ebe jc 10e,front,right,1,1,0.9985
+257,ebe jc 10e,rear,left,1,1,0.998
+257,ebe jc 10e,rear,right,0,1,0.871
+262,ebe jc 10e,front,left,1,1,1.0
+262,ebe jc 10e,front,right,1,1,1.0
+262,ebe jc 10e,rear,left,1,1,1.0
+262,ebe jc 10e,rear,right,1,1,1.0
+273,mini,front,left,0,0,0.0
+273,mini,front,right,0,0,0.0
+273,mini,rear,left,0,1,1.0
+273,mini,rear,right,0,1,1.0
+278,m fi 550,front,left,0,0,0.0
+278,m fi 550,front,right,0,0,0.0025
+278,m fi 550,rear,left,1,1,0.9985
+278,m fi 550,rear,right,1,1,1.0
+285,bmw chef,front,left,0,0,0.0
+285,bmw chef,front,right,0,0,0.0
+285,bmw chef,rear,left,0,0,0.032
+285,bmw chef,rear,right,0,0,0.012
+286,bmw chef,front,left,0,0,0.0
+286,bmw chef,front,right,0,0,0.0
+286,bmw chef,rear,left,0,0,0.0
+286,bmw chef,rear,right,0,0,0.0005
+288,bmw chef,front,left,1,0,0.0
+288,bmw chef,front,right,1,0,0.0
+288,bmw chef,rear,left,0,1,0.939
+288,bmw chef,rear,right,0,1,0.916
+289,bmw chef,front,left,1,0,0.139
+289,bmw chef,front,right,1,0,0.381
+289,bmw chef,rear,left,0,1,1.0
+289,bmw chef,rear,right,0,1,0.999
+291,bmw chef,front,left,0,0,0.0
+291,bmw chef,front,right,0,0,0.0
+291,bmw chef,rear,left,1,1,0.624
+291,bmw chef,rear,right,1,1,0.994
+292,bmw chef,front,left,0,0,0.0
+292,bmw chef,front,right,0,0,0.0
+292,bmw chef,rear,left,1,1,0.9935
+292,bmw chef,rear,right,1,1,0.991
+293,bmw chef,front,left,0,0,0.0
+293,bmw chef,front,right,0,0,0.0
+293,bmw chef,rear,left,0,1,0.704
+293,bmw chef,rear,right,0,0,0.2235
+294,bmw chef,front,left,0,0,0.0
+294,bmw chef,front,right,0,0,0.0
+294,bmw chef,rear,left,1,1,0.9705
+294,bmw chef,rear,right,1,1,0.991
+295,bmw chef,front,left,0,0,0.0005
+295,bmw chef,front,right,0,0,0.0
+295,bmw chef,rear,left,1,1,0.9415
+295,bmw chef,rear,right,1,1,0.9795
+296,bmw chef,front,left,0,0,0.0
+296,bmw chef,front,right,0,0,0.0
+296,bmw chef,rear,left,1,0,0.2405
+296,bmw chef,rear,right,1,0,0.063
+297,bmw chef,front,left,0,0,0.0
+297,bmw chef,front,right,0,0,0.0
+297,bmw chef,rear,left,0,0,0.0
+297,bmw chef,rear,right,0,0,0.0
+298,bmw chef,front,left,0,0,0.039
+298,bmw chef,front,right,0,0,0.045
+298,bmw chef,rear,left,0,0,0.098
+298,bmw chef,rear,right,0,0,0.0105
+300,bmw chef,front,left,0,0,0.0
+300,bmw chef,front,right,0,0,0.0
+300,bmw chef,rear,left,1,1,0.9865
+300,bmw chef,rear,right,1,1,0.974
+301,bmw chef,front,left,0,0,0.191
+301,bmw chef,front,right,0,0,0.1175
+301,bmw chef,rear,left,1,0,0.0
+301,bmw chef,rear,right,1,0,0.0
+302,bmw chef,front,left,0,0,0.0
+302,bmw chef,front,right,0,0,0.0
+302,bmw chef,rear,left,0,0,0.0
+302,bmw chef,rear,right,0,0,0.0
+303,bmw chef,front,left,0,0,0.0
+303,bmw chef,front,right,0,0,0.0
+303,bmw chef,rear,left,0,0,0.0
+303,bmw chef,rear,right,0,0,0.0
+304,bmw chef,front,left,0,0,0.0
+304,bmw chef,front,right,0,0,0.0
+304,bmw chef,rear,left,0,0,0.0
+304,bmw chef,rear,right,0,0,0.0
+305,bmw chef,front,left,0,0,0.0
+305,bmw chef,front,right,0,0,0.0
+305,bmw chef,rear,left,0,0,0.0
+305,bmw chef,rear,right,0,0,0.0
+306,bmw chef,front,left,0,0,0.0
+306,bmw chef,front,right,0,0,0.0
+306,bmw chef,rear,left,0,0,0.001
+306,bmw chef,rear,right,0,0,0.0
+307,bmw chef,front,left,0,0,0.0
+307,bmw chef,front,right,0,0,0.0
+307,bmw chef,rear,left,0,0,0.0
+307,bmw chef,rear,right,0,0,0.0
+308,bmw chef,front,left,0,0,0.0
+308,bmw chef,front,right,0,0,0.0
+308,bmw chef,rear,left,0,0,0.0
+308,bmw chef,rear,right,0,0,0.0
+309,bmw chef,front,left,0,0,0.0
+309,bmw chef,front,right,0,0,0.0
+309,bmw chef,rear,left,0,0,0.0
+309,bmw chef,rear,right,0,0,0.0
+310,bmw chef,front,left,0,0,0.0
+310,bmw chef,front,right,0,0,0.0
+310,bmw chef,rear,left,0,0,0.0025
+310,bmw chef,rear,right,0,0,0.0
+311,bmw chef,front,left,0,0,0.0005
+311,bmw chef,front,right,0,0,0.0005
+311,bmw chef,rear,left,1,1,0.652
+311,bmw chef,rear,right,1,1,0.7015
+313,bmw chef,front,left,0,0,0.0
+313,bmw chef,front,right,0,0,0.0
+313,bmw chef,rear,left,1,1,0.9115
+313,bmw chef,rear,right,1,1,0.938
+314,bmw chef,front,left,0,0,0.0
+314,bmw chef,front,right,0,0,0.0
+314,bmw chef,rear,left,1,1,0.979
+314,bmw chef,rear,right,1,1,0.947
+315,bmw chef,front,left,0,0,0.0
+315,bmw chef,front,right,0,0,0.0
+315,bmw chef,rear,left,1,1,0.9065
+315,bmw chef,rear,right,1,1,0.8895
+316,bmw chef,front,left,0,0,0.0
+316,bmw chef,front,right,0,0,0.0
+316,bmw chef,rear,left,1,1,1.0
+316,bmw chef,rear,right,1,1,0.9885
+332,bmw chef,front,left,0,0,0.0
+332,bmw chef,front,right,0,0,0.0
+332,bmw chef,rear,left,0,0,0.235
+332,bmw chef,rear,right,0,1,0.8845
+333,bmw chef,front,left,0,0,0.0
+333,bmw chef,front,right,0,0,0.0
+333,bmw chef,rear,left,1,1,0.8215
+333,bmw chef,rear,right,1,0,0.518
+334,bmw chef,front,left,0,0,0.0
+334,bmw chef,front,right,0,0,0.0
+334,bmw chef,rear,left,1,1,0.9635
+334,bmw chef,rear,right,1,1,0.8535
+335,bmw chef,front,left,0,0,0.0
+335,bmw chef,front,right,0,0,0.0
+335,bmw chef,rear,left,1,1,0.9855
+335,bmw chef,rear,right,1,1,0.964
+336,bmw chef,front,left,0,0,0.0
+336,bmw chef,front,right,0,0,0.0
+336,bmw chef,rear,left,1,1,0.608
+336,bmw chef,rear,right,1,1,0.8185
+337,bmw chef,front,left,0,0,0.0
+337,bmw chef,front,right,0,0,0.0
+337,bmw chef,rear,left,1,1,0.5895
+337,bmw chef,rear,right,1,1,0.8965
+338,bmw chef,front,left,0,0,0.0
+338,bmw chef,front,right,0,0,0.0
+338,bmw chef,rear,left,1,1,0.906
+338,bmw chef,rear,right,1,1,0.984
+339,bmw chef,front,left,0,0,0.0
+339,bmw chef,front,right,0,0,0.0
+339,bmw chef,rear,left,0,0,0.0
+339,bmw chef,rear,right,0,0,0.0
+340,bmw chef,front,left,0,0,0.0
+340,bmw chef,front,right,0,0,0.0
+340,bmw chef,rear,left,1,1,0.8585
+340,bmw chef,rear,right,1,1,0.9305
+341,bmw chef,front,left,0,0,0.0
+341,bmw chef,front,right,0,0,0.0
+341,bmw chef,rear,left,0,0,0.0
+341,bmw chef,rear,right,0,0,0.0
+343,in hw 200,front,left,0,0,0.0
+343,in hw 200,front,right,0,0,0.0
+343,in hw 200,rear,left,0,0,0.0025
+343,in hw 200,rear,right,0,0,0.0
+344,in hw 200,front,left,0,0,0.0
+344,in hw 200,front,right,0,0,0.0
+344,in hw 200,rear,left,1,1,0.7535
+344,in hw 200,rear,right,1,1,0.7275
+414,unnamed b,front,left,1,0,0.118
+414,unnamed b,front,right,1,1,0.8345
+414,unnamed b,rear,left,1,0,0.119
+414,unnamed b,rear,right,1,0,0.024
+415,unnamed b,front,left,1,1,1.0
+415,unnamed b,front,right,1,1,0.996
+415,unnamed b,rear,left,1,1,1.0
+415,unnamed b,rear,right,1,1,1.0
+416,unnamed b,front,left,1,0,0.0525
+416,unnamed b,front,right,1,1,0.6645
+416,unnamed b,rear,left,1,1,1.0
+416,unnamed b,rear,right,1,1,1.0
+417,unnamed b,front,left,1,1,0.988
+417,unnamed b,front,right,1,1,0.999
+417,unnamed b,rear,left,1,1,1.0
+417,unnamed b,rear,right,1,1,1.0
+418,unnamed b,front,left,1,1,0.5285
+418,unnamed b,front,right,1,1,0.8335
+418,unnamed b,rear,left,1,0,0.0615
+418,unnamed b,rear,right,1,0,0.0155
+456,mu de 8880,front,left,0,0,0.0
+456,mu de 8880,front,right,0,0,0.0
+456,mu de 8880,rear,left,0,0,0.0215
+456,mu de 8880,rear,right,0,0,0.0245
+457,mu de 8880,front,left,0,0,0.0
+457,mu de 8880,front,right,0,0,0.0005
+457,mu de 8880,rear,left,0,1,0.899
+457,mu de 8880,rear,right,0,0,0.187
+458,mu de 8880,front,left,0,0,0.0
+458,mu de 8880,front,right,0,0,0.0
+458,mu de 8880,rear,left,0,0,0.4695
+458,mu de 8880,rear,right,0,0,0.0
+459,mu de 8880,front,left,0,0,0.0
+459,mu de 8880,front,right,0,0,0.0
+459,mu de 8880,rear,left,0,0,0.102
+459,mu de 8880,rear,right,0,0,0.0
+460,mu de 8880,front,left,0,0,0.0
+460,mu de 8880,front,right,0,0,0.0
+460,mu de 8880,rear,left,0,0,0.0
+460,mu de 8880,rear,right,0,0,0.0
+461,mu de 8880,front,left,0,0,0.0
+461,mu de 8880,front,right,0,0,0.0
+461,mu de 8880,rear,left,0,0,0.0
+461,mu de 8880,rear,right,0,0,0.0
+462,mu de 8880,front,left,0,0,0.0
+462,mu de 8880,front,right,0,0,0.0
+462,mu de 8880,rear,left,0,0,0.0255
+462,mu de 8880,rear,right,0,0,0.003
+464,mu de 8880,front,left,0,0,0.0
+464,mu de 8880,front,right,0,0,0.0
+464,mu de 8880,rear,left,0,0,0.0895
+464,mu de 8880,rear,right,0,0,0.0005
+470,unnamed c,front,left,1,1,0.9985
+470,unnamed c,front,right,1,1,1.0
+470,unnamed c,rear,left,1,1,1.0
+470,unnamed c,rear,right,1,1,1.0
+489,unnamed c,front,left,1,1,1.0
+489,unnamed c,front,right,1,1,1.0
+489,unnamed c,rear,left,1,1,1.0
+489,unnamed c,rear,right,1,1,1.0
+523,skoda,front,left,0,0,0.0
+523,skoda,front,right,0,0,0.0
+523,skoda,rear,left,1,1,1.0
+523,skoda,rear,right,1,1,0.685
+524,skoda,front,left,0,0,0.0
+524,skoda,front,right,0,0,0.0
+524,skoda,rear,left,1,1,0.9015
+524,skoda,rear,right,1,1,0.9795
+525,skoda,front,left,0,0,0.0
+525,skoda,front,right,0,0,0.0
+525,skoda,rear,left,1,1,0.9135
+525,skoda,rear,right,1,1,0.949
+526,skoda,front,left,0,0,0.0
+526,skoda,front,right,0,0,0.0
+526,skoda,rear,left,1,1,0.9705
+526,skoda,rear,right,1,0,0.0
+527,skoda,front,left,1,0,0.001
+527,skoda,front,right,1,0,0.004
+527,skoda,rear,left,1,1,0.9735
+527,skoda,rear,right,1,1,0.985
+529,skoda,front,left,0,0,0.0
+529,skoda,front,right,0,0,0.0
+529,skoda,rear,left,1,1,0.8315
+529,skoda,rear,right,1,1,0.9495
+530,skoda,front,left,0,0,0.0
+530,skoda,front,right,0,0,0.0
+530,skoda,rear,left,0,0,0.0
+530,skoda,rear,right,0,0,0.0
+531,skoda,front,left,0,0,0.0
+531,skoda,front,right,0,0,0.0
+531,skoda,rear,left,1,1,0.9985
+531,skoda,rear,right,1,1,1.0
+532,skoda,front,left,0,0,0.0
+532,skoda,front,right,0,0,0.0
+532,skoda,rear,left,1,1,1.0
+532,skoda,rear,right,1,1,0.981
+533,skoda,front,left,0,0,0.0005
+533,skoda,front,right,0,0,0.0035
+533,skoda,rear,left,1,1,0.855
+533,skoda,rear,right,1,1,0.907
+559,ohr rh 500,front,left,1,1,0.7065
+559,ohr rh 500,front,right,1,1,0.909
+559,ohr rh 500,rear,left,1,1,0.9975
+559,ohr rh 500,rear,right,1,1,0.9985
+560,ohr rh 500,front,left,0,0,0.0
+560,ohr rh 500,front,right,0,0,0.001
+560,ohr rh 500,rear,left,1,1,0.7985
+560,ohr rh 500,rear,right,1,0,0.4885
+561,ohr rh 500,front,left,1,1,0.9315
+561,ohr rh 500,front,right,1,1,0.998
+561,ohr rh 500,rear,left,1,1,1.0
+561,ohr rh 500,rear,right,1,1,1.0
+566,r f5957e,front,left,1,1,1.0
+566,r f5957e,front,right,1,1,0.999
+566,r f5957e,rear,left,1,1,1.0
+566,r f5957e,rear,right,1,1,1.0
+567,r f5957e,front,left,0,0,0.0
+567,r f5957e,front,right,1,0,0.022
+567,r f5957e,rear,left,1,0,0.138
+567,r f5957e,rear,right,1,0,0.019
+568,r f5957e,front,left,1,1,1.0
+568,r f5957e,front,right,1,1,0.9975
+568,r f5957e,rear,left,1,1,1.0
+568,r f5957e,rear,right,1,1,0.995
+569,r f5957e,front,left,1,1,0.542
+569,r f5957e,front,right,0,0,0.0
+569,r f5957e,rear,left,1,0,0.024
+569,r f5957e,rear,right,0,0,0.0
+570,r f5957e,front,left,1,1,1.0
+570,r f5957e,front,right,1,1,1.0
+570,r f5957e,rear,left,0,0,0.0
+570,r f5957e,rear,right,0,0,0.0
+571,r f5957e,front,left,1,1,0.9345
+571,r f5957e,front,right,0,0,0.058
+571,r f5957e,rear,left,1,1,0.9925
+571,r f5957e,rear,right,1,1,0.9965
+572,r f5957e,front,left,1,0,0.477
+572,r f5957e,front,right,1,0,0.0005
+572,r f5957e,rear,left,1,1,1.0
+572,r f5957e,rear,right,1,1,1.0
+573,r f5957e,front,left,1,0,0.0395
+573,r f5957e,front,right,0,0,0.006
+573,r f5957e,rear,left,1,1,1.0
+573,r f5957e,rear,right,1,1,1.0
+574,r f5957e,front,left,1,0,0.0005
+574,r f5957e,front,right,1,0,0.0
+574,r f5957e,rear,left,1,1,0.696
+574,r f5957e,rear,right,1,1,0.6045
+575,r f5957e,front,left,0,0,0.0
+575,r f5957e,front,right,0,0,0.0
+575,r f5957e,rear,left,1,0,0.367
+575,r f5957e,rear,right,1,0,0.0505
+621,bmw chef,front,left,0,0,0.0
+621,bmw chef,front,right,0,0,0.0
+621,bmw chef,rear,left,0,0,0.0
+621,bmw chef,rear,right,0,0,0.0
+622,bmw chef,front,left,0,0,0.0
+622,bmw chef,front,right,0,0,0.0
+622,bmw chef,rear,left,1,0,0.2295
+622,bmw chef,rear,right,1,0,0.016
+623,bmw chef,front,left,0,0,0.0
+623,bmw chef,front,right,0,0,0.0
+623,bmw chef,rear,left,1,0,0.1755
+623,bmw chef,rear,right,1,0,0.3925
+624,bmw chef,front,left,0,0,0.0
+624,bmw chef,front,right,0,0,0.0
+624,bmw chef,rear,left,0,0,0.0
+624,bmw chef,rear,right,0,0,0.0
+625,bmw chef,front,left,0,0,0.0
+625,bmw chef,front,right,0,0,0.0
+625,bmw chef,rear,left,1,0,0.4315
+625,bmw chef,rear,right,1,0,0.482
+626,bmw chef,front,left,0,0,0.0
+626,bmw chef,front,right,0,0,0.0
+626,bmw chef,rear,left,0,0,0.0
+626,bmw chef,rear,right,0,0,0.0
+627,bmw chef,front,left,0,0,0.0
+627,bmw chef,front,right,0,0,0.0
+627,bmw chef,rear,left,1,1,0.5815
+627,bmw chef,rear,right,1,0,0.2095
+628,bmw chef,front,left,0,0,0.0
+628,bmw chef,front,right,0,0,0.0
+628,bmw chef,rear,left,0,0,0.0
+628,bmw chef,rear,right,0,0,0.0
+629,bmw chef,front,left,0,0,0.0
+629,bmw chef,front,right,0,0,0.0
+629,bmw chef,rear,left,0,0,0.0
+629,bmw chef,rear,right,0,0,0.0
+630,bmw chef,front,left,0,0,0.0
+630,bmw chef,front,right,0,0,0.0
+630,bmw chef,rear,left,1,0,0.4565
+630,bmw chef,rear,right,1,1,0.684
+631,bmw chef,front,left,0,0,0.0
+631,bmw chef,front,right,0,0,0.0
+631,bmw chef,rear,left,1,0,0.457
+631,bmw chef,rear,right,1,0,0.4785
+762,mini lichtschranken,front,left,0,1,1.0
+762,mini lichtschranken,front,right,1,1,0.9975
+762,mini lichtschranken,rear,left,1,1,0.999
+762,mini lichtschranken,rear,right,1,1,0.9755
+810,pa oz14,front,left,1,0,0.0
+810,pa oz14,front,right,1,0,0.0
+810,pa oz14,rear,left,1,1,1.0
+810,pa oz14,rear,right,1,1,0.9995
+811,pa oz14,front,left,1,0,0.0
+811,pa oz14,front,right,1,0,0.0
+811,pa oz14,rear,left,1,1,1.0
+811,pa oz14,rear,right,1,1,1.0
+892,ts sg 319,front,left,0,0,0.003
+892,ts sg 319,front,right,0,0,0.0005
+892,ts sg 319,rear,left,0,0,0.0
+892,ts sg 319,rear,right,0,0,0.0
+896,ts sg 319,front,left,0,0,0.3355
+896,ts sg 319,front,right,0,0,0.2055
+896,ts sg 319,rear,left,0,0,0.0
+896,ts sg 319,rear,right,0,0,0.0
+897,ts sg 319,front,left,0,0,0.0025
+897,ts sg 319,front,right,0,0,0.343
+897,ts sg 319,rear,left,0,0,0.004
+897,ts sg 319,rear,right,0,0,0.0015

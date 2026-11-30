@@ -1,0 +1,3 @@
+split,signals,tests,vehicles,defective,good,share_of_signals,good_rate
+train,1972,493,77,1047,925,80.0,46.9
+test,492,123,17,265,227,20.0,46.1

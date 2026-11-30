@@ -1,11 +1,25 @@
-__pycache__/
+# Python virtual environment (rebuild it with: pip install -r requirements.txt)
+sensors-data/
 .venv/
+venv/
+
+# Local backups (2+ GB, not part of the project)
+_backup/
+
+# Python and Jupyter leftovers
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor settings
 .vscode/
-raw_data/
-data_acquisition/csv_format_tests/
-data_acquisition/msa1_copy/
-ml_model/logistic_regression1.ipynb
-git rm --cached csv_data/pipeline_v3/0_signals.csv
-ml_model\4_window\simulation_results_3_levels
-ml_model\4_window\simulation_results_5_levels
-ml_model\4_window\simulation_results_5_levels_full
+.idea/
+
+# Secrets
+.env
+
+# System and Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
